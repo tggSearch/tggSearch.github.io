@@ -43,7 +43,11 @@
             console.log(url);
             const regex = /[?&]target=([^&]*)/;
             const results = regex.exec(url);
-            return results ? decodeURIComponent(results[1]) : null;
+            const target = results ? decodeURIComponent(results[1]) : null;
+            // 兼容已分享的旧币安链接中的邀请码拼写错误。
+            return target === 'https://www.binance.com/join?ref==betrys'
+                ? 'https://www.binance.com/join?ref=betrys'
+                : target;
         }
 
         // 获取目标网址参数并解码

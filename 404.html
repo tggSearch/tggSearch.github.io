@@ -1,0 +1,14 @@
+---
+layout: page
+title: 404 错误
+permalink: /404.html
+sitemap: false
+---
+<script>
+    // 兼容历史误写地址，并保留完整目标参数。
+    if (window.location.pathname === '/docs./302.html') {
+        window.location.replace('/docs/302.html' + window.location.search + window.location.hash);
+    }
+</script>
+<p>无法找到你想要的内容</p>
+<a href="{{ '/' | relative_url }}">返回首页</a>

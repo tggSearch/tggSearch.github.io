@@ -17,7 +17,7 @@ pin: false
 <a href='./302.html?target=https://cnfgeouygw.net/join/90884854' target='_blank'> OKX 官网注册 </a>
 </div>
 
-- 币安（Binance），[币安官网注册地址](./302.html?target=https://www.binance.com/join?ref==betrys)
+- 币安（Binance），[币安官网注册地址](./302.html?target=https://www.binance.com/join?ref=betrys)
 
 
 - 火必（Huobi），[火必官网注册地址](./302.html?target=https://www.htx.co.si/invite/zh-cn/1g?invite_code=xgf98223)
