@@ -2,7 +2,7 @@
 title: telegram为什么搜不到群，教你搜群小技巧
 description:  telegram这么好玩，但是进入一片空白，也没办法搜索到我想要的群，怎么才能搜索到群呢，今天教大家一个绝招。
 keywords: telegram
-canonical_url: 'https://tggsearch.github.io/docs/telegram-no-search-group.html'
+canonical_url: 'https://tggsearch.github.io/docs/telegram-no-search-gorup.html'
 categories: [ telegram ]
 ---
 telegram 在搜索方面做的比较烂的应用，你基本上靠 telegram 自身的搜索是没办法搜索到任何东西的，当然能搜索到1-2个，但是对你来说是非常有限的，下面我们就来看看如何在 telegram 中搜索群。

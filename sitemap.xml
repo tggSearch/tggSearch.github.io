@@ -5,7 +5,7 @@ permalink: /sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {% assign emitted_urls = "" | split: "," %}
-{% for entry in site.pages %}{% if entry.layout %}{% unless entry.sitemap == false or entry.url contains '/admin/' or entry.url contains '/docs/docs/' or entry.url == '/sitemap.xml' or entry.name contains ' copy.' %}
+{% for entry in site.pages %}{% if entry.layout %}{% unless entry.sitemap == false or entry.url contains '/admin/' or entry.url contains '/docs/docs/' or entry.url contains '/docs/page' or entry.url == '/sitemap.xml' or entry.name contains ' copy.' %}
 {% capture entry_canonical %}{% include canonical-url.html item=entry %}{% endcapture %}
 {% assign entry_canonical = entry_canonical | strip %}
 {% assign entry_path = entry_canonical | remove: site.url %}

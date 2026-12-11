@@ -1,13 +1,15 @@
 ---
-title: Telegram 收不到验证码 2027：最新版升级、+86 短信与登录验证排查教程
-description: Telegram 收不到短信验证码怎么办？从官方最新版升级、已登录设备验证码、+86 号码短信接收，到登录邮箱、通行密钥与请求限流，按实际提示逐步排查。
+title: "Telegram 收不到验证码 2027：最新版升级、+86 短信与登录验证排查教程"
+description: "Telegram 验证码收不到按最新版升级、旧设备、短信、邮箱与通行密钥排查，补充换机前创建和检查凭据同步的方法。"
 keywords: Telegram收不到验证码2027, 电报收不到短信, Telegram强制更新, UPDATE_APP_TO_LOGIN, +86验证码, Telegram登录邮箱, Telegram通行密钥
 canonical_url: 'https://tggsearch.github.io/docs/telegram-no-verification-code-2027.html'
 categories: [ telegram ]
-cover: /assets/img/guides/telegram-no-verification-code-2027.webp
-cover_alt: Telegram 收不到验证码：2027 技术排查指南，覆盖版本升级、接收方式与短信通道
-image: /assets/img/guides/telegram-no-verification-code-2027.webp
+cover: "/assets/img/guides/telegram-no-verification-code-2027.webp"
+cover_alt: "Telegram 收不到验证码 2027：最新版升级、+86 短信与登录验证排查教程主题插图（非真实界面）"
+image: "/assets/img/guides/telegram-no-verification-code-2027.webp"
 last_modified_at: 2026-12-11
+review_status: "sources_checked"
+review_scope: "官方资料核对；未进行账号或设备实测"
 ---
 
 输入手机号后，Telegram 一直不来短信，应该先更新软件、检查旧设备，还是联系运营商？这三个动作都有适用条件，顺序弄错，就容易反复重试却找不到原因。
@@ -125,6 +127,15 @@ Telegram 已公开支持 **Passkey，中文通常称为通行密钥**。在支�
 - **还没创建，但旧设备仍登录：**可以在该设备的“设置 → 隐私与安全 → 通行密钥”中检查是否可用，按官方流程配置，确认凭据保存在自己可访问的位置。
 
 如果所有设备都退出了，也没有预先保存的凭据，不能临时凭空生成一把钥匙来找回账号。设置好通行密钥后，仍要维护账号关联的手机号。[官方通行密钥技术说明](https://core.telegram.org/api/passkeys)
+
+### 换设备前：在仍登录的设备上创建并确认同步
+
+1. 在自己仍能使用的官方客户端中进入“设置 → 隐私与安全 → 通行密钥”，检查创建入口。
+2. 按系统提示保存到自己掌控的密码管理器或设备凭据中；记录使用的是哪个 Apple / Google 或其他密码管理身份，不分享密钥。
+3. 换机前在目标设备确认同一凭据服务可访问、所需同步已完成。跨系统不应假设自动同步，也不要先退出唯一会话来测试。
+4. 登录页提供通行密钥时再按系统验证继续；若不提供或凭据不可用，回到实际可用的验证方式。
+
+它可以在支持条件下替代某次短信验证，但不能替代手机号归属和全部账号恢复条件；完全退出后、从未创建过密钥，不能临时补建来找回。账号仍应关联自己控制的有效号码。此节依据 [官方通行密钥公告](https://telegram.org/blog/passkeys-and-gift-offers)，未在读者的设备上验证同步结果。
 
 已有登录手机、只是想使用电脑的用户，还可以按官方电脑端显示的二维码登录流程，用已登录手机授权。它适合扩展已有登录会话，不能代替完全失去账号访问权限时的恢复验证。[官方二维码登录说明](https://core.telegram.org/api/qr-login)
 

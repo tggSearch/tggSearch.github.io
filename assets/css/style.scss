@@ -1258,3 +1258,15 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .market-apple-account strong { color:#3d557c;font-size:13px; }.market-apple-account p { margin:5px 0 0;font-size:11px;color:#7b8da9;line-height:1.8; }
 .market-apple-account>a { display:inline-flex;align-items:center;min-height:44px;margin-left:auto;flex-shrink:0;font-size:12px;font-weight:600; }
 @media(max-width:700px) { .market-apple-account { flex-wrap:wrap;padding:15px; }.market-apple-account>div { flex:1; }.market-apple-account>a { margin-left:54px; }.market-apple-account p { font-size:12px; } }
+/* Updated technical guides: bounded tables, explanatory diagrams and honest review scope. */
+.tutorial-table-wrap { max-width:100%;overflow-x:auto;margin:18px 0 24px; }
+.article-page .tutorial-table-wrap table { display:table;width:100%;border-collapse:collapse;table-layout:fixed;font-size:13px;line-height:1.75; }
+.article-page .tutorial-table-wrap th { background:#f2f6fc;color:#345273; }
+.article-page .tutorial-table-wrap th,.article-page .tutorial-table-wrap td { padding:12px;border:1px solid #e2e9f3;vertical-align:top;overflow-wrap:anywhere; }
+.article-page .tutorial-diagram { margin:22px 0; }
+.article-page [data-reading-body] .tutorial-diagram img { display:block;width:100%;max-width:640px;height:auto;margin:0 auto; }
+.tutorial-diagram figcaption { text-align:center;font-size:11px;color:#8b99ac;margin-top:7px; }
+.article-review-note { margin:26px 0 0;padding:14px 16px;border:1px solid #e4eaf3;background:#f9fbfe;border-radius:10px; }
+.article-review-note strong { color:#6a7d99;font-size:12px; }
+.article-review-note p { margin:6px 0 0;color:#8a98ab;font-size:12px;line-height:1.8; }
+@media(max-width:760px) { .article-page .tutorial-table-wrap table { font-size:12px; }.article-page .tutorial-table-wrap th,.article-page .tutorial-table-wrap td { padding:8px; }.article-review-note { padding:12px; } }

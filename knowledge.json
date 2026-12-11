@@ -11,7 +11,7 @@ sitemap: false
   "ai_learning_center": {{ '/ai.html' | absolute_url | jsonify }},
   "articles": [
     {% assign indexed_count = 0 %}{% for post in site.posts %}{% unless post.sitemap == false or site.data.crawl.excluded_paths contains post.url %}{% if indexed_count > 0 %},{% endif %}{% assign indexed_count = indexed_count | plus: 1 %}
-    {"title": {{ post.title | jsonify }}, "url": {{ post.url | absolute_url | jsonify }}, "summary": {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | jsonify }}, "categories": {{ post.categories | jsonify }}, "published": {{ post.date | date_to_xmlschema | jsonify }}, "modified": {{ post.last_modified_at | default: post.date | date_to_xmlschema | jsonify }}}
+    {"title": {{ post.title | jsonify }}, "url": {{ post.url | absolute_url | jsonify }}, "summary": {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | jsonify }}, "categories": {{ post.categories | jsonify }}, "published": {{ post.date | date_to_xmlschema | jsonify }}, "modified": {{ post.last_modified_at | default: post.date | date_to_xmlschema | jsonify }}{% if post.review_status %}, "verification": {"status": {{ post.review_status | jsonify }}, "scope": {{ post.review_scope | jsonify }}, "checked_at": {{ post.last_modified_at | date: "%Y-%m-%d" | jsonify }}}{% endif %}}
     {% endunless %}{% endfor %}
   ]
 }

@@ -1,6 +1,6 @@
 {% assign sd_site = '/' | absolute_url %}
 {% assign sd_logo = site.data.site.logo | absolute_url %}
-{% assign sd_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+{% assign sd_description = seo_description | default: page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
 {% assign sd_title = page.title %}{% if paginator.page > 1 %}{% capture sd_title %}教程归档 · 第 {{ paginator.page }} 页{% endcapture %}{% endif %}
 {% assign sd_category_id = page.category_id | default: page.categories.first %}
 {% assign sd_category = site.data.categories.categories | where: 'id', sd_category_id | first %}

@@ -12,6 +12,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.canonicals, self.graphs, self.links = [], [], []
+        self.meta = {}
         self.h1 = 0
         self.in_json = False
         self.buffer = ''
@@ -19,6 +20,10 @@ class Page(HTMLParser):
         a = dict(attrs)
         if tag == 'link' and a.get('rel') == 'canonical':
             self.canonicals.append(a.get('href'))
+        if tag == 'meta':
+            key = a.get('name') or a.get('property')
+            if key:
+                self.meta.setdefault(key, []).append(a.get('content', ''))
         if tag == 'h1':
             self.h1 += 1
         if tag == 'a':
@@ -65,11 +70,35 @@ for path in root.rglob('*.html'):
     assert page.h1 >= 1 if content['@type'] == 'BlogPosting' else page.h1 == 1, (path, page.h1)
     assert content['url'] == page.canonicals[0], path
     checked += 1
+for slug in ('twitter-delete-account', 'telegram-no-search-gorup'):
+    legacy_page = parse(root / ('docs/' + slug + '.html'))
+    assert legacy_page.canonicals == ['https://tggsearch.github.io/docs/' + slug + '.html'], slug
 archive = parse(root / 'docs/page2/index.html')
 assert archive.canonicals == ['https://tggsearch.github.io/docs/page2/']
 assert any('#tutorial-list' in href for href in archive.links)
 urls = [el.text for el in ET.parse(root / 'sitemap.xml').findall('.//{*}loc')]
 assert len(urls) == len(set(urls)), 'Duplicate sitemap canonical'
+assert not any('/docs/page' in urlsplit(url).path for url in urls), 'Noindex archive in sitemap'
+home = parse(root / 'index.html')
+assert len(home.meta.get('description', [])) == 1
+assert 'QQ' not in home.meta['description'][0]
+assert not any('noindex' in rule for rule in home.meta.get('robots', []))
+descriptions = {home.meta['description'][0]}
+archives = list(root.glob('docs/page*/index.html'))
+for path in archives:
+    archive_page = parse(path)
+    assert any('noindex' in rule and 'follow' in rule for rule in archive_page.meta.get('robots', [])), path
+    assert len(archive_page.meta.get('description', [])) == 1, path
+    description = archive_page.meta['description'][0]
+    assert description not in descriptions, path
+    descriptions.add(description)
+    assert archive_page.meta.get('og:description') == [description], path
+    graph = archive_page.graphs[0]['@graph']
+    assert next(n for n in graph if n['@type'] == 'WebPage')['description'] == description, path
+for name in ('telegram', 'twitter', 'youtube', 'exchange', 'account', 'line', 'gmail'):
+    category = parse(root / (name + '.html'))
+    assert not any('noindex' in rule for rule in category.meta.get('robots', [])), name
+print(f'Validated unique descriptions and noindex/follow on {len(archives)} archives; home and categories remain indexable.')
 for url in urls:
     assert urlsplit(url).netloc == 'tggsearch.github.io', url
     path = unquote(urlsplit(url).path).lstrip('/')

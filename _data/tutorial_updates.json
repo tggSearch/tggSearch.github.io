@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "file": "_posts/2024-08-16-telegram-account-stolen.md",
+      "new": false,
+      "title": "Telegram 被盗后踢不掉陌生设备？旧设备、新登录与账号恢复应急教程",
+      "theme": "security",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://bugs.telegram.org/c/218",
+        "https://core.telegram.org/method/account.resetAuthorization",
+        "https://telegram.org/faq#q-my-phone-was-stolen-what-do-i-do"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-telegram-invite-link-not-working.md",
+      "new": true,
+      "title": "Telegram 邀请链接失效、进不去群、申请加入没反应怎么办？",
+      "theme": "discovery",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://core.telegram.org/api/invites"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-telegram-send-as-personal-profile.md",
+      "new": true,
+      "title": "Telegram 群主怎么从频道身份切回个人？匿名管理员与头像显示排查",
+      "theme": "discovery",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://core.telegram.org/api/channel",
+        "https://core.telegram.org/method/channels.getSendAs",
+        "https://telegram.org/blog/filters-anonymous-admins-comments"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2025-02-25-telegram-how-to-search.md",
+      "new": false,
+      "title": "Telegram 怎么搜群、频道、群内消息和公开帖子？四种入口使用教程",
+      "theme": "discovery",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://core.telegram.org/method/channels.searchPosts",
+        "https://t.me/chineseSearchService",
+        "https://telegram.org/blog/filters-anonymous-admins-comments",
+        "https://telegram.org/blog/post-search-story-albums-and-more"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2024-12-30-telegram-no-search.md",
+      "new": false,
+      "title": "电报什么都搜不到？先检查搜索入口、范围和关键词",
+      "theme": "discovery",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://core.telegram.org/method/channels.searchPosts",
+        "https://t.me/chineseSearchService",
+        "https://telegram.org/blog/filters-anonymous-admins-comments"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-line-transfer-chat-history.md",
+      "new": true,
+      "title": "LINE 换手机怎么保住聊天记录？同系统、跨系统与没有旧机的迁移指南",
+      "theme": "line",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://help-o.line.me/line/smartphone?contentId=20000100&lang=zh-Hant",
+        "https://help.line.me/line/smartphone/?contentId=200000425",
+        "https://help.line.me/line/smartphone/?contentId=20020033&lang=zh-Hant"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2024-06-02-gmail-no-email.md",
+      "new": false,
+      "title": "Gmail 收不到邮件、空间已满？清理后测试收信与退信处理教程",
+      "theme": "gmail",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://support.google.com/googleone/answer/9776477?hl=zh-Hans",
+        "https://support.google.com/mail/answer/6596?hl=zh-Hans"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-chrome-extension-install-failed.md",
+      "new": true,
+      "title": "Chrome 扩展装不上？添加至 Chrome 不可用、手机与组织策略排查",
+      "theme": "chrome",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://support.google.com/chrome_webstore/answer/2664769?hl=zh-Hans"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2024-01-31-youtube-error.md",
+      "new": false,
+      "title": "YouTube 能打开但视频一直转圈？网页、App 与单条视频排查教程",
+      "theme": "youtube",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://support.google.com/youtube/answer/3037019?hl=zh-Hans"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-netflix-household-travel-error.md",
+      "new": true,
+      "title": "Netflix 提示设备不属于同户怎么办？家中电视、出差与临时观看排查",
+      "theme": "netflix",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://help.netflix.com/zh-cn/node/127200"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-telegram-no-verification-code-2027.md",
+      "new": false,
+      "title": "Telegram 收不到验证码 2027：最新版升级、+86 短信与登录验证排查教程",
+      "theme": "security",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://core.telegram.org/api/auth",
+        "https://core.telegram.org/api/errors",
+        "https://core.telegram.org/api/passkeys",
+        "https://core.telegram.org/api/qr-login",
+        "https://core.telegram.org/constructor/auth.sentCodePaymentRequired",
+        "https://core.telegram.org/constructor/auth.sentCodeTypeEmailCode",
+        "https://core.telegram.org/constructor/auth.sentCodeTypeFirebaseSms",
+        "https://core.telegram.org/constructor/auth.sentCodeTypeSetUpEmailRequired",
+        "https://core.telegram.org/method/auth.resendCode",
+        "https://core.telegram.org/method/auth.sendCode",
+        "https://core.telegram.org/method/auth.signIn",
+        "https://t.me/chineseSearchService",
+        "https://telegram.org/apps",
+        "https://telegram.org/blog/passkeys-and-gift-offers",
+        "https://telegram.org/faq#login-and-sms",
+        "https://telegram.org/support",
+        "https://wap.gz.10086.cn/waps/static/1/Page/internationalMessage/index.html"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2026-12-11-codex-china-setup-guide.md",
+      "new": false,
+      "title": "Codex 在国内如何使用？网络、Google 邮箱、安装登录与会员开通全流程",
+      "theme": "codex",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://chatgpt.com/",
+        "https://chatgpt.com/download/",
+        "https://chatgpt.com/pricing/",
+        "https://github.com/openai/codex/issues/14148",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://help.openai.com/en/articles/7426629-why-cant-i-log-in-to-chatgpt",
+        "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+        "https://learn.chatgpt.com/docs/auth?surface=cli",
+        "https://learn.chatgpt.com/docs/quickstart",
+        "https://support.google.com/accounts/answer/27441?hl=zh-Hans",
+        "https://tggsearch.shop/",
+        "https://tggsearch.shop/products/6af41b88c3e7f602438df221"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    },
+    {
+      "file": "_posts/2024-02-27-twitter-error.md",
+      "new": false,
+      "title": "X / Twitter 登录与使用异常：验证器丢失、备用码和搜索问题排查",
+      "theme": "security",
+      "checked_at": "2026-12-11",
+      "verification": "sources_checked",
+      "device_tested": false,
+      "sources": [
+        "https://help.x.com/en/managing-your-account/issues-with-login-authentication",
+        "https://help.x.com/en/managing-your-account/two-factor-authentication",
+        "https://help.x.com/en/using-x/mentions-and-replies"
+      ],
+      "second_pass_checked_at": "2026-12-11",
+      "unverified": "未进行真实账号、iOS/Android设备或付费服务操作测试；不能保证未来版本行为不变"
+    }
+  ],
+  "audit_scope": "逐篇核对操作前提、资格、等待时间、恢复边界与因果表述；官方文档核验不等于设备实测"
+}

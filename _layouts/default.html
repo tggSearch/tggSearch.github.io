@@ -97,6 +97,7 @@
             {% if is_post and page.cover %}<figure class="article-cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" width="1200" height="675" fetchpriority="high"><figcaption>主题插图 · 探格教程</figcaption></figure>{% endif %}
             {{ content }}
             {% if is_post %}</div>
+              {% if page.review_status == 'sources_checked' %}<aside class="article-review-note" aria-label="本文核验范围"><strong>资料核验 {{ page.last_modified_at | date: '%Y-%m-%d' }}</strong><p>{{ page.review_scope | escape }}。功能、界面与账号资格以当前官方说明为准；主题插图不代表实机操作截图。</p></aside>{% endif %}
               <footer class="article-footer">
                 <p>最后更新于 {{ page.last_modified_at | default: page.date | date: "%Y-%m-%d" }}</p>
                 <a href="{{ '/' | relative_url }}">返回首页，查看更多教程 <span aria-hidden="true">→</span></a>

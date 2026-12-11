@@ -1,0 +1,20 @@
+{
+  "generator": "image_gen",
+  "date": "2026-12-11",
+  "purpose": "Conceptual editorial illustrations, not actual software screenshots",
+  "themes": [
+    "security",
+    "discovery",
+    "line",
+    "gmail",
+    "chrome",
+    "youtube",
+    "netflix",
+    "codex"
+  ],
+  "style": "Landscape minimal 3D editorial software troubleshooting illustrations; no text or logos.",
+  "generated_diagrams": {
+    "telegram-session-triage.webp": "Telegram 陌生设备排查：旧设备仍登录、只有新设备、完全登不上；非真实界面。",
+    "codex-auth-triage.webp": "Codex 登录排查：桌面端、CLI 回调、设备码登录；非真实界面。"
+  }
+}

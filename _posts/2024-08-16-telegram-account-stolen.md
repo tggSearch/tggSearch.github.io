@@ -1,63 +1,67 @@
 ---
 layout: default
-title: telegram为什么会被盗
-description: telegram盗号经常会出现，那么有哪些奇葩的盗号方式，以及我们如何来识别盗号，其次我们应该如何防止被盗号呢？
+title: "Telegram 被盗后踢不掉陌生设备？旧设备、新登录与账号恢复应急教程"
+description: "Telegram 被盗后怎样处理陌生会话？按仍有旧设备、只有新登录设备和完全无法登录分流，解释新会话安全限制、设备核对、两步验证与防钓鱼。"
 canonical_url: 'https://tggsearch.github.io/docs/telegram-account-stolen.html'
 categories: [ telegram ]
+last_modified_at: 2026-12-11
+cover: "/assets/img/guides/troubleshooting-security.webp"
+cover_alt: "Telegram 被盗后踢不掉陌生设备？旧设备、新登录与账号恢复应急教程主题插图（非真实界面）"
+image: "/assets/img/guides/troubleshooting-security.webp"
+review_status: "sources_checked"
+review_scope: "官方资料核对；未进行账号或设备实测"
 ---
-Telegram 是一款以隐私保护和安全性著称的即时通讯应用，然而，尽管其安全措施相对完善，用户的账号仍然可能面临被盗的风险。了解为什么 Telegram 会被盗号、识别盗号方式及采取防范措施，对保护个人信息至关重要。下面，我们将详细讨论这些问题。
 
-你有时候会不会遇到这样的情况：发现有一些消息被人阅读了，或者你的聊天中偶尔有不是你发送的消息，甚至你的账号突然被双向限制，或直接被封了。然而，你自己并没有进行任何异常操作，那么为什么会出现这些问题呢？遇到这些情况，大概率是你的账号被泄露了，其他人正在利用你的账号作乱。
+> **资料核验：2026-12-11。** 已核对官方资料；未做 iOS / Android 实机测试。 菜单可能随版本变化；主题图为 AI 生成插图，不是真实界面截图。
 
-### 常见的盗号场景
-这里我们列举一些场景的盗号场景，大家遇到后可以对号入座，提前进行发现，避免后续被盗号。
 
-#### 自行泄漏验证码
-这种是比较常见的，泄漏的是短信验证码或者telegram的设备码，短信验证码可能大家都已经警惕性比较高了，不会轻易泄漏，但是设备验证码因为发送的是英文，很多人看不懂，就直接截图发给别人了，导致被盗，就像下面这样的截图，很多人是看不懂的，所以就简单的直接截图发送给别人，从而导致账号被盗。
+发现陌生登录后，先**保住自己仍能用的会话**，不要先退出全部设备、清数据或卸载。无法踢掉陌生设备，不一定是手机故障：Telegram 对刚登录的会话存在终止旧会话的安全限制。
 
-<div align=center>
-    <img alt="telegram-login-code" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/telegram-login-code.webp" class="page-img" width="70%" onerror="this.onerror=null;this.src='/assets/img/telegram-login-code.webp'" />
-</div>
+## 先按你手里的设备分流
 
-#### 盗号机器人
-很多人会做一些假的 telegram 官方机器人，告诉你你账号有风险，需要按照步骤提供你的登录的设备码和密码，这时候很多人都不懂，以为真的账号有风险需要处理，因此就将设备码、短信或者密码给到机器人了，机器人获取到你的信息以后就可以直接登录你账号了。那么怎么识别官方和非官方账号呢？
+- **仍有自己长期登录的手机或电脑：**从这台可信旧设备进入“设置 → 设备”，核对并终止陌生会话。
+- **只剩刚登录的新设备：**保留它，检查是否有安全等待提示；别把它也退出。
+- **所有设备都登不上：**先处理登录与号码控制权，不要购买“强制踢人”服务。
 
-1. 官方账号都是有认证标识的，就是自带这种蓝色的官方认证标识；
-2. 官方因为没有中文的运营，是绝对不会给你发中文信息的；
-3. 官方是从来不会发送什么账号有风险的问题，只要你账号有问题都需要主动的去查询，不会给你主动push发送；
+官方会话接口列有 `FRESH_RESET_AUTHORISATION_FORBIDDEN`：当前会话登录不足24小时，不能终止其他会话。官方反馈页也建议使用可信旧会话或等待安全限制解除。具体以客户端的安全提示为准，不能承诺每个账号到点必定恢复。[Telegram 官方会话接口](https://core.telegram.org/method/account.resetAuthorization)、[官方新会话说明](https://bugs.telegram.org/c/218)
 
-大家只需要认准这个官方账号就行了，不是这个官方账号发送的都别相信
+<figure class="tutorial-diagram"><img src="/assets/img/guides/telegram-session-triage.webp" alt="Telegram 陌生会话三种情况排查图" width="1200" height="675" loading="lazy"><figcaption>AI 生成排查示意图，非客户端界面截图。</figcaption></figure>
 
-<div align=center>
-    <img alt="telegram-offical-account" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/telegram-offical-account.webp" class="page-img" width="70%" onerror="this.onerror=null;this.src='/assets/img/telegram-offical-accounte.webp'" />
-</div>
+## 一、仍有可信旧设备：先处理会话，再加固账号
 
-### 如何防止被盗
-有以下几种方式可以避免被盗号，大家依照下面的进行安全设置，可以大大的保护自己的账号信息。
+1. 打开自己确认安全的旧设备，进入“设置 → 设备”；部分版本入口在隐私与安全的活跃会话中。
+2. 对照设备类型、登录时间、最近活动和客户端名称。位置是连接信息的参考，不能只凭城市不同就认定被盗。
+3. 找到无法解释的会话，选择终止；使用“终止其他所有会话”前，确认当前这台确实是自己要保留的设备。
+4. 返回设备列表，检查陌生会话是否消失，再观察是否出现新的异常登录。
 
-#### 首先定期检查你的登录设备
-在 telegram 中的设置里面，你可以看到一个设备选项，比如下图这样的。
+两步验证用于加强后续登录，**不能代替检查已存在的会话**。清理后再进入“隐私与安全 → 两步验证”，设置独立密码，确认恢复邮箱由自己掌控。手机丢失、号码被接管时，还应联系运营商处理 SIM 卡。[Telegram 账号与丢失设备说明](https://telegram.org/faq#q-my-phone-was-stolen-what-do-i-do)
 
-<div align=center>
-    <img alt="telegram-setting" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/telegram-setting.webp" class="page-img" width="50%" onerror="this.onerror=null;this.src='/assets/img/telegram-setting.webp'" />
-</div>
+## 二、只有新登录设备：为什么终止按钮不成功？
 
-在设备里面，你可以看到你当前账户登录的所有设备信息，这个就要你自己检查下，到底哪些是你的设备，哪些不是，比如下方这种，不是你的要删掉。
+如果页面提示不能从新设备终止旧会话，先记录提示和这次登录时间。换一个刚登录的网页或重新安装，并不能让新会话变成可信旧会话。
 
-<div align=center>
-    <img alt="telegram-device" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/telegram-device.webp" class="page-img" width="50%" onerror="this.onerror=null;this.src='/assets/img/telegram-device.webp'" />
-</div>
+此时优先做三件事：
 
-#### 设置二重密码，永远不要透露他人
-在 telegram 中最安全的就是设置二次密码了，但是你自己一定要牢记这个密码，只要你有二次密码并且不泄漏给别人，你账号永远是安全的，而且二次密码官方也不会需要的，因此只要你不泄漏这个密码，是不可能被盗的。那么怎么设置二次密码呢？
+- 查找是否还有自己之前登录的电脑、平板或另一台手机，不要贸然清除其登录状态。
+- 保留当前会话和原始通知，按应用实际提示等待，避免连续重新登录。
+- 通过其他可信渠道提醒联系人，暂时忽略你账号发出的借款、转账、验证码或扫码请求。
 
-<div align=center>
-    <img alt="telegram-setting-1" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/telegram-setting-1.webp" class="page-img" width="30%" onerror="this.onerror=null;this.src='/assets/img/telegram-setting-1.webp'" />
-    <img alt="telegram-private" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/ttelegram-private.webp" class="page-img" width="30%" onerror="this.onerror=null;this.src='/assets/img/telegram-private.webp'" />
-    <img alt="telegram-password" src="https://cdn.jsdelivr.net/gh/tggsearch/tggsearch.github.io/assets/img/ttelegram-password.webp" class="page-img" width="30%" onerror="this.onerror=null;this.src='/assets/img/telegram-password.webp'" />
-</div>
+等待期间无法保证攻击者没有继续操作，因此要尽快处理可控的邮箱、手机号和设备安全。不要通过删除账号或主动退出最后会话来“试试看”。
 
-大家可以根据上面的截图，第一步点击设置，找到隐私与安全，在隐私和安全中找到两步验证就可以完成了。
+## 三、完全登不上：先找回访问路径
 
-#### 验证码不要给任何人
-这里就是大家要注意的，验证码是千万不要给任何人，官方也不会需要你验证码的，官方如果想要登录你账号那是很简单的，毕竟验证码都是官方发的，因此不要把验证码给任何人。
+先确认手机号仍归你控制，检查官方客户端实际给出的验证方式。仍有通行密钥或其他已登录设备时，按对应官方流程尝试；若要求你不知道的两步验证密码，使用客户端的恢复入口并阅读等待及数据影响说明。
+
+详见 [Telegram 验证码与登录方式排查](/docs/telegram-no-verification-code-2027.html)。没有现存会话、没有预先保存的通行密钥，也无法接收验证时，不能承诺通过某个机器人立即找回。
+
+## 四、不要靠语言、头像或“客服”名称判断真伪
+
+旧版文章曾把“官方不会发中文”作为判断依据，这不可靠。更重要的是：**不要把 Telegram 登录码、两步验证密码或会话文件发给任何人，也不要扫描陌生人发来的登录二维码。**
+
+两步验证能降低风险，但不能保证永远不会被盗。已解锁的设备、被复制的会话和钓鱼授权仍需防范。所谓“验证账号”“解除风控”的对话尤其要核对来源。
+
+## 五、处理后怎样确认？
+
+记录一次设备列表检查结果，确认恢复邮箱与手机号仍可用，检查近期消息和管理权限变化。群主或管理员还要检查群设置、邀请链接与其他管理员是否被改动。
+
+需要协助理解提示，可联系右下角客服，提供脱敏的系统版本、提示文字和发生时间。**不要发送登录码或账号会话文件，本站无法绕过 Telegram 的会话限制。**

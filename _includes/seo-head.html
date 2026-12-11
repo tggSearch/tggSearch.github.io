@@ -7,13 +7,23 @@
 {% capture seo_old_href %}href="{{ seo_old_canonical }}"{% endcapture %}{% capture seo_new_href %}href="{{ seo_canonical }}"{% endcapture %}
 {% capture seo_old_content %}content="{{ seo_old_canonical }}"{% endcapture %}{% capture seo_new_content %}content="{{ seo_canonical }}"{% endcapture %}
 {% assign seo_base = seo_base | replace: seo_old_href, seo_new_href | replace: seo_old_content, seo_new_content %}
+{% assign seo_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
 {% if paginator.page > 1 %}
+  {% capture seo_archive_description %}探格教程文章归档第 {{ paginator.page }} 页，共 {{ paginator.total_pages }} 页。本页收录：{% for post in paginator.posts limit: 3 %}{{ post.title | strip_html }}{% unless forloop.last %}；{% endunless %}{% endfor %}。浏览历史教程，或进入软件栏目查找使用指南。{% endcapture %}
+  {% capture seo_old_description %}content="{{ seo_description | escape }}"{% endcapture %}
+  {% assign seo_description = seo_archive_description | strip | normalize_whitespace %}
+  {% capture seo_new_description %}content="{{ seo_description | escape }}"{% endcapture %}
+  {% assign seo_base = seo_base | replace: seo_old_description, seo_new_description %}
   {% capture seo_archive_title %}教程归档 · 第 {{ paginator.page }} 页{% endcapture %}
   {% capture seo_old_title %}content="{{ page.title | escape }}"{% endcapture %}{% capture seo_new_title %}content="{{ seo_archive_title | escape }}"{% endcapture %}
   {% assign seo_base = seo_base | replace: seo_old_title, seo_new_title %}
 {% endif %}
 {{ seo_base }}
+{% if paginator.page > 1 %}
+<meta name="robots" content="noindex, follow, max-image-preview:large">
+{% else %}
 <meta name="robots" content="max-image-preview:large">
+{% endif %}
 <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | absolute_url }}">
 <link rel="alternate" type="application/json" title="探格教程公开内容索引" href="{{ '/knowledge.json' | absolute_url }}">
 {% include structured-data.html canonical=seo_canonical %}
