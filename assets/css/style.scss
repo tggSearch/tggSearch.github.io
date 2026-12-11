@@ -1143,3 +1143,118 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .reward-float .reward-float__gift:hover,.reward-float .reward-float__shop:hover { background:#f7f9fd; }
 .reward-float .reward-float__close { width:24px;height:24px;top:-10px;right:-7px;font-size:15px; }
 @media(max-width:760px) { .reward-float { width:78px;padding:5px; }.reward-float .reward-float__gift img { width:27px;height:27px; }.reward-float .reward-float__shop svg { width:25px;height:25px; }.reward-float .reward-float__gift,.reward-float .reward-float__shop { min-height:53px; }.reward-float__shop span { font-size:9px; } }
+/* App directory: curated shelf, categories and denser app listings. */
+.market-heading { display:flex; justify-content:space-between; align-items:center; gap:30px; margin-bottom:28px; }
+.main-content .market-heading h1 { margin:8px 0 10px; color:#213653; font-size:30px; letter-spacing:-.03em; }
+.market-heading p { color:#7a889c; font-size:14px; margin:0; }
+.market-search { flex:0 1 330px; display:flex; align-items:center; gap:10px; padding:5px 6px 5px 13px; border:1px solid #dfe5ef; border-radius:11px; background:#fff; color:#8b9bb3; }
+.market-search:focus-within { border-color:#7898ee; box-shadow:0 0 0 3px #315ee811; }
+.market-search input { width:100%; min-width:0; min-height:34px; padding:0; border:0; background:transparent; color:#243b5c; font:inherit; font-size:14px; outline:none; }
+.market-search input:focus-visible { outline:none; }
+.market-search button { border:0; background:#edf2ff; color:#315ee8; border-radius:7px; min-height:36px; padding:0 12px; font-size:12px; white-space:nowrap; cursor:pointer; }
+.market-featured { margin-bottom:30px; }
+.market-featured .portal-block-heading h2,.market-results .portal-block-heading h2 { font-size:19px; }
+.market-recommendations { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.market-pick { padding:22px; border:1px solid color-mix(in srgb,var(--app-color) 18%,white); border-radius:16px; background:linear-gradient(135deg,color-mix(in srgb,var(--app-color) 10%,white),#fff); }
+.market-pick__label { display:block; font-size:11px; color:color-mix(in srgb,var(--app-color) 75%,#173653); margin-bottom:18px; font-weight:600; }
+.market-pick__app { display:flex; align-items:center; gap:13px; }
+.main-content .market-pick__app img { width:56px;height:56px; object-fit:contain; border-radius:13px; margin:0; }
+.main-content .market-pick h3 { font-size:19px; color:#263b57; margin:0 0 5px; }
+.market-pick__app span { font-size:10px; color:#7d8da4; }
+.market-pick p { margin:17px 0 14px; font-size:12px; line-height:1.8; color:#70819b; }
+.market-pick>a { display:inline-flex; align-items:center; min-height:44px; font-size:12px; font-weight:600; }
+.market-catalog { display:grid; grid-template-columns:200px minmax(0,1fr); gap:26px; }
+.market-sidebar { align-self:start; padding:18px 12px; background:#fff; border:1px solid var(--line); border-radius:14px; }
+.main-content .market-sidebar h2 { font-size:13px; margin:0 10px 14px; color:#8796ab; }
+.market-sidebar nav { display:grid; gap:6px; }
+.market-sidebar nav button { display:grid; grid-template-columns:1fr auto; gap:5px; padding:13px 10px; border:0; border-radius:9px; background:transparent; text-align:left; color:#566b88; cursor:pointer; }
+.market-sidebar nav button strong { font-size:13px; font-weight:600; }.market-sidebar nav button small { grid-column:1/-1; font-size:10px; color:#8e9cb0; }.market-sidebar nav button>span { grid-area:1/2; font-size:11px; }
+.market-sidebar nav button[aria-pressed=true] { background:#edf2ff; color:#315ee8; }
+.market-sidebar__note { margin:20px 8px 0; padding-top:18px; border-top:1px solid #eef1f6; }.market-sidebar__note strong { font-size:11px;color:#71829a; }.market-sidebar__note p { font-size:11px;line-height:1.9;color:#8a98ab;margin:8px 0; }.market-sidebar__note>span { font-size:9px;color:#9aa6b7; }
+.market-platforms { display:flex; flex-wrap:wrap; gap:6px; margin:-2px 0 18px; }.market-platforms button { min-height:40px;padding:7px 12px; border:1px solid transparent;border-radius:8px; background:transparent;color:#7a8ba4;font-size:12px;cursor:pointer; }.market-platforms button[aria-pressed=true] { background:#eaf0ff;color:#315ee8; }.market-platforms .market-reset { margin-left:auto;font-size:11px; }
+.market-results { min-width:0; }#market-list-title { scroll-margin-top:90px; }
+.market-results .software-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+.market-results .software-card { padding:17px; border-radius:13px; }.market-results .software-card__top { gap:12px;margin-bottom:0; }
+.main-content .software-real-icon { flex-shrink:0;width:48px;height:48px;object-fit:contain;border-radius:11px;margin:0; }
+.main-content .market-results .software-card h3 { font-size:14px;margin:0 0 4px;line-height:1.5; }
+.market-results .software-category { font-size:10px; }
+.market-results .software-card p { font-size:12px;line-height:1.8;margin:13px 0; }
+.market-results .software-card__bottom { border:0;padding-top:0;gap:10px; }.market-results .software-platforms { gap:4px; }.market-results .software-platforms span { padding:3px 6px;font-size:9px;border-radius:4px; }
+.market-results .software-card__bottom a { min-height:36px; padding:0 11px; font-size:11px;white-space:nowrap; }
+@media(max-width:900px) { .market-catalog { grid-template-columns:165px minmax(0,1fr);gap:16px; }.market-pick { padding:17px; }.market-heading { gap:20px; }.market-search { flex-basis:280px; } }
+@media(max-width:700px) {
+ .market-heading { align-items:stretch;flex-direction:column;gap:17px;margin-bottom:24px; }.main-content .market-heading h1 { font-size:25px; }.market-search { flex-basis:auto;max-width:100%; }.market-search input { font-size:16px;min-height:38px; }.market-search button { min-height:44px; }
+ .market-recommendations { grid-template-columns:1fr;gap:10px; }.market-pick { position:relative;padding:16px; }.market-pick__label { margin-bottom:12px; }.market-pick p { margin:12px 0 0;max-width:80%; }.market-pick>a { position:absolute;right:14px;top:14px;font-size:10px; }.main-content .market-pick__app img { width:46px;height:46px; }.main-content .market-pick h3 { font-size:17px; }
+ .market-catalog { display:block; }.market-sidebar { padding:10px;margin-bottom:22px; }.main-content .market-sidebar h2,.market-sidebar__note,.market-sidebar nav button small { display:none; }.market-sidebar nav { grid-template-columns:repeat(3,minmax(0,1fr));gap:5px; }.market-sidebar nav button { padding:10px 8px;min-height:44px;align-items:center; }.market-sidebar nav button strong { font-size:12px; }
+ .market-results .software-grid { grid-template-columns:1fr; }.market-platforms button { min-height:44px;padding-inline:9px; }.market-platforms .market-reset { margin-left:0; }.main-content .market-results .software-card h3 { font-size:15px; }.market-results .software-card p { font-size:13px; }.market-results .software-card__bottom a { min-height:44px; }.market-results .software-platforms span { font-size:10px; }
+}
+/* Editorial storefront: a lead feature, curated shelves and compact catalogue. */
+.software-page { background:#f6f8fc; }
+.software-page .main-content { max-width:1240px;padding:32px 28px 0; }
+.software-market { max-width:none;padding:0; }
+.market-heading { margin-bottom:30px; }.market-heading .eyebrow { font-size:10px;letter-spacing:.16em;color:#7889a4; }.main-content .market-heading h1 { font-size:32px;font-weight:750; }.market-heading p { font-size:14px; }.market-search { flex-basis:300px;box-shadow:0 3px 12px #23334d04; }
+.market-showcase { grid-template-columns:1.5fr 1fr;grid-template-rows:repeat(2,1fr);gap:14px; }
+.market-showcase .market-pick { position:relative;overflow:hidden;background:#fff;border-color:#e5eaf2;padding:20px 24px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 14px; }
+.market-showcase .market-pick__label { grid-column:1/-1;margin-bottom:10px;color:#8a98ad;font-size:10px; }
+.market-showcase .market-pick__app { gap:12px; }.main-content .market-showcase .market-pick h3 { font-weight:700;font-size:18px; }.market-showcase .market-pick p { grid-column:1; margin:10px 0 0;max-width:none;font-size:12px; }.market-showcase .market-pick>a { grid-column:2;grid-row:2/4;align-self:center;position:static;white-space:nowrap;min-height:40px;padding:0 12px;border-radius:8px;background:#f1f5fc;font-size:11px; }
+.market-showcase .market-pick:first-child { grid-row:1/3;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;min-height:300px;padding:30px 34px;border:0;background:radial-gradient(ellipse at 100% 0,#53beee88,transparent 65%),linear-gradient(120deg,#123a73,#196fa9);color:#fff; }
+.market-showcase .market-pick:first-child:after { content:'';position:absolute;right:-70px;top:-65px;width:310px;height:310px;border:1px solid #ffffff1c;border-radius:50%;box-shadow:0 0 0 40px #ffffff05,0 0 0 85px #ffffff05;pointer-events:none; }
+.market-showcase .market-pick:first-child .market-pick__label { color:#bbdeff;margin-bottom:30px;letter-spacing:.08em; }.main-content .market-showcase .market-pick:first-child h3 { color:#fff;font-size:34px; }.main-content .market-showcase .market-pick:first-child .market-pick__app img { width:74px;height:74px;border-radius:18px; }.market-showcase .market-pick:first-child .market-pick__app span { color:#c4ddf7;font-size:12px; }.market-showcase .market-pick:first-child p { color:#d5e7f8;margin:22px 0 18px;line-height:1.8;max-width:85%; }.market-showcase .market-pick:first-child>a { color:#184d80;background:#fff;padding:0 18px;min-height:42px;font-size:12px;z-index:1; }.market-pick__watermark { position:absolute;bottom:-12px;right:-4px;color:#ffffff07;font-size:70px;line-height:1;font-weight:800;letter-spacing:-.05em;pointer-events:none; }
+.market-vpn { margin:32px 0; }.market-vpn .portal-block-heading { align-items:center; }.market-vpn .portal-block-heading p { font-size:12px;color:#8a98ad;margin:9px 0 0 14px; }.market-vpn .portal-block-heading>a { font-size:12px; }
+.vpn-shelf { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px; }.vpn-shelf article { background:#fff;border:1px solid #e3e9f2;border-radius:15px;padding:20px; }.vpn-shelf__top { display:flex;gap:12px;align-items:center; }.main-content .vpn-shelf__top img { width:48px;height:48px;border-radius:12px;margin:0;object-fit:contain; }.main-content .vpn-shelf h3 { font-size:16px;margin:0 0 4px;font-weight:700;color:#283d58; }.vpn-shelf__top div>span { font-size:10px;color:#95a1b2; }.vpn-free-label { margin-left:auto;white-space:nowrap;align-self:flex-start;font-size:9px;padding:3px 7px;border-radius:5px;background:#eaf8f2;color:#358365; }.vpn-quota { display:block;font-size:17px;color:#2a3c57;margin-top:20px; }.vpn-shelf article>p { color:#8290a5;font-size:12px;line-height:1.8;margin:8px 0 15px; }.vpn-shelf__actions { display:flex;align-items:center;justify-content:space-between;gap:10px; }.vpn-shelf__actions a { display:inline-flex;align-items:center;min-height:40px;font-size:11px; }.vpn-shelf__actions a:first-child { padding:0 13px;background:#edf2ff;border-radius:8px;font-weight:600; }.vpn-shelf__actions a:last-child { color:#91a0b5; }.vpn-shelf__note { margin:12px 2px 0;color:#98a3b3;font-size:10px;line-height:1.8; }.market-results .software-plan-link { font-size:11px;margin:-3px 0 12px;color:#398770; }
+.market-results .software-card { box-shadow:0 3px 12px #25395903; }.main-content .market-results .software-card h3 { font-weight:650;font-size:15px; }.market-results .software-card__top { min-height:52px; }.main-content .software-real-icon { width:50px;height:50px;border-radius:12px; }.market-results .software-card p { font-size:12px; }
+@media(max-width:1050px) { .market-showcase { grid-template-columns:1.2fr 1fr; }.market-showcase .market-pick { padding:18px; }.market-showcase .market-pick>a { grid-column:1/-1;grid-row:auto;justify-self:start;margin-top:10px; }.market-showcase .market-pick:first-child { padding:26px; }.vpn-free-label { display:none; } }
+@media(max-width:700px) {
+ .software-page .main-content { padding:22px 16px 0; }.main-content .market-heading h1 { font-size:27px; }.market-heading p { font-size:13px; }.market-search { flex-basis:auto; }.market-showcase { grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px; }.market-showcase .market-pick:first-child { grid-column:1/-1;grid-row:auto;min-height:260px;padding:24px; }.main-content .market-showcase .market-pick:first-child h3 { font-size:30px; }.market-showcase .market-pick:first-child .market-pick__label { margin-bottom:24px; }.market-showcase .market-pick:first-child p { max-width:100%;font-size:13px; }.market-showcase .market-pick { display:flex;align-items:flex-start;flex-direction:column;padding:15px; }.market-showcase .market-pick__app { flex-direction:column;align-items:flex-start;gap:9px; }.main-content .market-showcase .market-pick h3 { font-size:16px; }.market-showcase .market-pick:first-child .market-pick__app { flex-direction:row;align-items:center;gap:14px; }.market-showcase .market-pick p { font-size:11px;flex:1; }.market-showcase .market-pick>a { margin-top:14px;font-size:10px;min-height:44px;padding-inline:9px; }.market-pick__watermark { font-size:62px; }
+ .vpn-shelf { grid-template-columns:1fr;gap:10px; }.vpn-shelf article { padding:17px; }.vpn-free-label { display:block; }.vpn-quota { margin-top:14px;font-size:17px; }.vpn-shelf article>p { font-size:13px; }.vpn-shelf__actions a { min-height:44px; }.market-vpn .portal-block-heading p { font-size:11px; }.market-vpn .portal-block-heading>a { white-space:nowrap;font-size:11px; }.market-sidebar nav { grid-template-columns:repeat(2,minmax(0,1fr)); }.market-results .software-card p { font-size:13px; }
+}
+/* Compact app rows: show more choices per screen. */
+.market-heading { margin-bottom:22px; }
+.market-showcase .market-pick:first-child { min-height:230px;padding:24px 28px; }
+.market-showcase .market-pick:first-child .market-pick__label { margin-bottom:18px; }
+.main-content .market-showcase .market-pick:first-child h3 { font-size:29px; }
+.main-content .market-showcase .market-pick:first-child .market-pick__app img { width:60px;height:60px; }
+.market-showcase .market-pick:first-child p { margin:15px 0 12px; }
+.market-showcase .market-pick:first-child>a { align-self:flex-start; }
+.market-showcase .market-pick { padding:15px 19px; }
+.market-showcase .market-pick__label { margin-bottom:7px; }
+.main-content .market-showcase .market-pick__app img { width:42px;height:42px; }
+.market-featured { margin-bottom:22px; }.market-vpn { margin:24px 0; }
+.vpn-shelf article { padding:15px; }.vpn-quota { margin-top:12px;font-size:15px; }.vpn-shelf article>p { margin:6px 0 10px; }.main-content .vpn-shelf__top img { width:40px;height:40px;border-radius:10px; }
+.market-catalog { grid-template-columns:170px minmax(0,1fr);gap:20px; }
+.market-results .software-grid { grid-template-columns:repeat(3,minmax(0,1fr));gap:10px; }
+.market-results .software-card { padding:13px;border-radius:11px; }
+.market-results .software-card__top { min-height:42px;gap:10px;align-items:center; }
+.main-content .software-real-icon { width:40px;height:40px;border-radius:10px; }
+.main-content .market-results .software-card h3 { font-size:13px;line-height:1.45;margin-bottom:3px; }
+.market-results .software-category { font-size:9px; }
+.market-results .software-card p { font-size:12px;line-height:1.65;margin:10px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden; }
+.market-results .software-card__bottom a { min-height:36px;padding:0 9px; }
+.market-results .software-plan-link { font-size:10px; }
+@media(max-width:1050px) { .market-results .software-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) {
+ .market-catalog { display:block; }.market-results .software-grid { grid-template-columns:1fr;gap:0;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff; }
+ .market-results .software-card { display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;border:0;border-bottom:1px solid #edf1f6;border-radius:0;padding:14px;box-shadow:none; }.market-results .software-card:last-child { border-bottom:0; }.market-results .software-card[hidden] { display:none; }
+ .market-results .software-card__top { grid-column:1; }.main-content .market-results .software-card h3 { font-size:14px; }.main-content .software-real-icon { width:42px;height:42px; }
+ .market-results .software-card p { grid-column:1/-1;font-size:12px;margin:8px 0 0;-webkit-line-clamp:2; }.market-results .software-card__bottom { grid-column:2;grid-row:1;margin:0;padding:0; }.market-results .software-card__bottom .software-platforms { display:none; }.market-results .software-card__bottom a { min-height:44px;padding-inline:12px; }.market-results .software-plan-link { grid-column:1/-1;grid-row:3;margin:8px 0 0;min-height:30px;display:inline-flex;align-items:center; }
+ .market-showcase .market-pick:first-child { min-height:220px;padding:22px; }.market-showcase .market-pick:first-child p { font-size:12px; }.market-showcase .market-pick { padding:13px; }.market-showcase .market-pick p { font-size:11px; }.market-showcase .market-pick>a { min-height:44px; }
+ .vpn-shelf article { display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:15px; }.vpn-shelf__top { grid-column:1/-1; }.vpn-quota { margin:8px 0 0;grid-column:1;font-size:15px; }.vpn-shelf article>p { grid-column:1/-1;font-size:12px;margin:0; }.vpn-shelf__actions { grid-column:1/-1; }.vpn-shelf__actions a { min-height:40px; }
+}
+.android-alternatives { margin:24px 0; }
+.android-alternatives .portal-block-heading p { margin:9px 0 0 14px;font-size:12px;color:#8a98ad; }
+.android-alternatives__list { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px; }
+.android-alternatives__list article { display:flex;align-items:center;gap:12px;padding:15px;background:#fff;border:1px solid var(--line);border-radius:12px; }
+.main-content .android-alternatives__list img { flex-shrink:0;width:40px;height:40px;margin:0;object-fit:contain;border-radius:10px; }
+.main-content .android-alternatives__list h3 { margin:0 0 5px;font-size:14px;font-weight:650; }
+.android-alternatives__list p { margin:0;font-size:10px;color:#8a98ad; }
+.android-alternatives__list a { margin-left:auto;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap;font-size:11px; }
+@media(max-width:900px) { .android-alternatives__list { grid-template-columns:1fr; } }
+.alternative-system { margin-top:16px; }
+.main-content .alternative-system>h3 { margin:0 0 10px;font-size:12px;font-weight:600;color:#7b8ca4; }
+.main-content .android-alternatives__list h4 { margin:0 0 5px;font-size:14px;font-weight:650;color:#2d415d; }
+#shadowrocket-alternatives-title { scroll-margin-top:90px; }
+.market-apple-account { display:flex;align-items:center;gap:14px;padding:17px 20px;margin:22px 0;background:#eef3ff;border:1px solid #dee7fb;border-radius:12px; }
+.market-apple-account__icon { display:grid;place-items:center;flex-shrink:0;width:40px;height:40px;border-radius:10px;background:#fff;color:#5675b9; }
+.market-apple-account strong { color:#3d557c;font-size:13px; }.market-apple-account p { margin:5px 0 0;font-size:11px;color:#7b8da9;line-height:1.8; }
+.market-apple-account>a { display:inline-flex;align-items:center;min-height:44px;margin-left:auto;flex-shrink:0;font-size:12px;font-weight:600; }
+@media(max-width:700px) { .market-apple-account { flex-wrap:wrap;padding:15px; }.market-apple-account>div { flex:1; }.market-apple-account>a { margin-left:54px; }.market-apple-account p { font-size:12px; } }

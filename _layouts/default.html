@@ -47,7 +47,7 @@
         
         <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | absolute_url }}">
     </head>
-    <body{% if paginator or page.url == '/' %} class="portal-page"{% elsif page.ai_center %} class="ai-page"{% elsif is_post %} class="article-page"{% elsif is_category %} class="category-page"{% else %} class="content-page"{% endif %}>
+    <body{% if paginator or page.url == '/' %} class="portal-page"{% elsif page.software_market %} class="software-page"{% elsif page.ai_center %} class="ai-page"{% elsif is_post %} class="article-page"{% elsif is_category %} class="category-page"{% else %} class="content-page"{% endif %}>
         
         {% include site-header.html %}
         

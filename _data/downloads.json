@@ -12,9 +12,13 @@
       "url": "https://telegram.org/android",
       "source": "官网 APK",
       "description": "从 Telegram 官网获取安卓安装包，更新与设备要求以官方页面为准。",
-      "icon": "/assets/img/icons/chat.svg",
+      "icon": "/assets/img/software/telegram.webp",
       "mark": "TG",
-      "color": "#27a7df"
+      "color": "#27a7df",
+      "recommendation": "安卓直接安装",
+      "recommendation_note": "无需通过应用商店，先查看官网安装说明。",
+      "category_id": "chat",
+      "telegram_group": "official"
     },
     {
       "id": "telegram-play",
@@ -27,9 +31,11 @@
       "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
       "source": "Google Play",
       "description": "通过 Google Play 安装和更新 Telegram，适合可使用该商店的设备。",
-      "icon": "/assets/img/icons/chat.svg",
+      "icon": "/assets/img/software/telegram.webp",
       "mark": "TG",
-      "color": "#27a7df"
+      "color": "#27a7df",
+      "category_id": "chat",
+      "telegram_group": "official"
     },
     {
       "id": "telegram-x",
@@ -42,9 +48,11 @@
       "url": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram",
       "source": "Google Play",
       "description": "Telegram 应用目录列出的实验性安卓客户端；与主客户端区分选择。",
-      "icon": "/assets/img/icons/chat.svg",
+      "icon": "/assets/img/software/telegram-x.webp",
       "mark": "TX",
-      "color": "#344861"
+      "color": "#344861",
+      "category_id": "chat",
+      "telegram_group": "official"
     },
     {
       "id": "clash-meta",
@@ -57,9 +65,12 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
       "source": "项目发布页",
       "description": "Clash 系安卓客户端。打开项目 Releases，按设备架构选择 APK。",
-      "icon": "/assets/img/icons/network.svg",
+      "icon": "/assets/img/software/clash-meta.webp",
       "mark": "CM",
-      "color": "#7160da"
+      "color": "#7160da",
+      "category_id": "network",
+      "alternative_group": "android",
+      "cost_label": "开源客户端 · 项目发布"
     },
     {
       "id": "flclash",
@@ -75,9 +86,14 @@
       "url": "https://github.com/concord-net/FlClash/releases",
       "source": "项目发布页",
       "description": "基于 Clash.Meta 的跨平台客户端；安卓用户选择对应 APK，桌面端选择对应系统包。",
-      "icon": "/assets/img/icons/network.svg",
+      "icon": "/assets/img/software/flclash.webp",
       "mark": "FL",
-      "color": "#158b88"
+      "color": "#158b88",
+      "recommendation": "手机电脑一起用",
+      "recommendation_note": "一个项目覆盖多个系统，按设备选择安装包。",
+      "category_id": "network",
+      "alternative_group": "android",
+      "cost_label": "开源客户端 · 项目发布"
     },
     {
       "id": "clash-verge",
@@ -92,9 +108,10 @@
       "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
       "source": "项目发布页",
       "description": "面向 Windows、macOS、Linux 的 Clash 系桌面客户端，不是安卓 APK。",
-      "icon": "/assets/img/icons/network.svg",
+      "icon": "/assets/img/software/clash-verge.webp",
       "mark": "CV",
-      "color": "#6258d5"
+      "color": "#6258d5",
+      "category_id": "network"
     },
     {
       "id": "v2rayng",
@@ -107,9 +124,12 @@
       "url": "https://github.com/2dust/v2rayNG/releases",
       "source": "项目发布页",
       "description": "安卓网络代理客户端，可作为寻找安卓代理软件时的另一选择，并非 Shadowrocket 安卓版。",
-      "icon": "/assets/img/icons/network.svg",
+      "icon": "/assets/img/software/v2rayng.webp",
       "mark": "NG",
-      "color": "#43905e"
+      "color": "#43905e",
+      "category_id": "network",
+      "alternative_group": "android",
+      "cost_label": "开源客户端 · 项目发布"
     },
     {
       "id": "shadowrocket",
@@ -125,9 +145,195 @@
       "url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
       "source": "Apple App Store",
       "description": "这里收录 Shadow Launch Technology Limited 的 Apple 商店版本。安卓设备请查看上方安卓客户端，不将同名 APK 当作此产品。",
-      "icon": "/assets/img/icons/download.svg",
+      "icon": "/assets/img/software/shadowrocket.webp",
       "mark": "SR",
-      "color": "#e87848"
+      "color": "#e87848",
+      "recommendation": "Apple 设备工具",
+      "recommendation_note": "先核对商店地区、开发者与设备兼容条件。",
+      "category_id": "network"
+    },
+    {
+      "id": "proton-vpn",
+      "name": "Proton VPN iOS 版",
+      "software": "Proton VPN",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "免费 VPN",
+      "category_id": "vpn",
+      "url": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+      "source": "Apple App Store",
+      "description": "免费方案不限流量；可选服务器及高级功能与付费版不同。",
+      "icon": "/assets/img/software/proton-vpn.webp",
+      "color": "#6d4aff",
+      "free_label": "免费不限流量",
+      "terms_url": "https://protonvpn.com/free-vpn/ios"
+    },
+    {
+      "id": "windscribe",
+      "name": "Windscribe iOS 版",
+      "software": "Windscribe",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "免费 VPN",
+      "category_id": "vpn",
+      "url": "https://apps.apple.com/us/app/private-vpn-proxy-windscribe/id1129435228",
+      "source": "Apple App Store",
+      "description": "默认每月 2GB；添加并验证邮箱后每月 10GB。免费服务器范围有限。",
+      "icon": "/assets/img/software/windscribe.webp",
+      "color": "#1388a8",
+      "free_label": "每月最高 10GB",
+      "terms_url": "https://windscribe.com/knowledge-base/articles/can-i-use-windscribe-for-free"
+    },
+    {
+      "id": "tunnelbear",
+      "name": "TunnelBear iOS 版",
+      "software": "TunnelBear",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "免费 VPN",
+      "category_id": "vpn",
+      "url": "https://apps.apple.com/us/app/tunnelbear-safe-and-fast-vpn/id564842283",
+      "source": "Apple App Store",
+      "description": "免费账号每月 2GB，适合轻量体验；未用流量不结转。",
+      "icon": "/assets/img/software/tunnelbear.webp",
+      "color": "#bf8a40",
+      "free_label": "每月 2GB",
+      "terms_url": "https://help.tunnelbear.com/hc/en-us/articles/360059027431-What-is-the-difference-between-a-free-and-paid-TunnelBear-account"
+    },
+    {
+      "id": "streisand",
+      "name": "Streisand iOS 版",
+      "software": "Streisand",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "代理客户端",
+      "category_id": "network",
+      "url": "https://apps.apple.com/us/app/streisand/id6450534064",
+      "source": "Apple App Store",
+      "description": "可作为 Shadowrocket 的独立替代客户端；需自行准备兼容的服务器配置，支持协议及具体功能以商店说明为准。",
+      "icon": "/assets/img/software/streisand.webp",
+      "color": "#4b74d6",
+      "alternative_group": "ios",
+      "cost_label": "免费下载 · 以商店为准",
+      "source_note": "价格核验：美国区 App Store，2026-12-11。内购及其他地区价格以实际页面为准。"
+    },
+    {
+      "id": "v2box",
+      "name": "V2Box iOS 版",
+      "software": "V2Box",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "代理客户端",
+      "category_id": "network",
+      "url": "https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690",
+      "source": "Apple App Store",
+      "description": "可作为 Shadowrocket 的独立替代客户端；需自行准备兼容的服务器配置，支持协议及具体功能以商店说明为准。",
+      "icon": "/assets/img/software/v2box.webp",
+      "color": "#488bae",
+      "alternative_group": "ios",
+      "cost_label": "免费下载 · 以商店为准",
+      "source_note": "价格核验：美国区 App Store，2026-12-11。内购及其他地区价格以实际页面为准。"
+    },
+    {
+      "id": "hiddify",
+      "name": "Hiddify iOS 版",
+      "software": "Hiddify",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "代理客户端",
+      "category_id": "network",
+      "url": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532",
+      "source": "Apple App Store",
+      "description": "可作为 Shadowrocket 的独立替代客户端；需自行准备兼容的服务器配置，支持协议及具体功能以商店说明为准。",
+      "icon": "/assets/img/software/hiddify.webp",
+      "color": "#426aab",
+      "alternative_group": "ios",
+      "cost_label": "免费下载 · 以商店为准",
+      "source_note": "价格核验：美国区 App Store，2026-12-11。内购及其他地区价格以实际页面为准。"
+    },
+    {
+      "id": "nekogram",
+      "name": "Nekogram",
+      "software": "Nekogram",
+      "platforms": [
+        "Android"
+      ],
+      "category": "Telegram 第三方客户端",
+      "category_id": "chat",
+      "url": "https://nekogram.app/download",
+      "source": "项目官网",
+      "description": "支持界面与聊天体验调整的开源第三方 Telegram 客户端。",
+      "icon": "/assets/img/software/nekogram.webp",
+      "color": "#458abb",
+      "telegram_group": "third-party"
+    },
+    {
+      "id": "plus-messenger",
+      "name": "Plus Messenger",
+      "software": "Plus Messenger",
+      "platforms": [
+        "Android"
+      ],
+      "category": "Telegram 第三方客户端",
+      "category_id": "chat",
+      "url": "https://play.google.com/store/apps/details?id=org.telegram.plus",
+      "source": "Google Play",
+      "description": "基于 Telegram API 的第三方客户端，提供主题和界面自定义选项。",
+      "icon": "/assets/img/software/plus-messenger.webp",
+      "color": "#458abb",
+      "telegram_group": "third-party"
+    },
+    {
+      "id": "64gram",
+      "name": "64Gram",
+      "software": "64Gram",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "category": "Telegram 第三方客户端",
+      "category_id": "chat",
+      "url": "https://github.com/TDesktop-x64/tdesktop/releases",
+      "source": "项目发布页",
+      "description": "基于 Telegram Desktop 的第三方桌面客户端，按系统选择发布包并阅读升级说明。",
+      "icon": "/assets/img/software/64gram.webp",
+      "color": "#458abb",
+      "telegram_group": "third-party"
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "全部软件",
+      "description": "浏览全部收录渠道"
+    },
+    {
+      "id": "chat",
+      "name": "通讯聊天",
+      "description": "Telegram 与移动客户端"
+    },
+    {
+      "id": "network",
+      "name": "网络工具",
+      "description": "Clash 系列与代理客户端"
+    },
+    {
+      "id": "vpn",
+      "name": "免费 VPN",
+      "description": "iPhone 与 iPad 免费方案"
     }
   ]
 }

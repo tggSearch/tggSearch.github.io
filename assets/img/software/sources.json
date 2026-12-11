@@ -1,0 +1,22 @@
+{
+  "retrieved": "2026-12-11",
+  "purpose": "Software identification; trademarks belong to their respective owners.",
+  "sources": {
+    "clash-meta": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "flclash": "https://raw.githubusercontent.com/concord-net/FlClash/main/assets/images/icon.png",
+    "clash-verge": "https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/main/src-tauri/icons/128x128@2x.png",
+    "v2rayng": "https://raw.githubusercontent.com/2dust/v2rayNG/master/fastlane/metadata/android/en-US/images/icon.png",
+    "shadowrocket": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/4c/02/4f4c0272-2fe6-777f-be0e-f4fe43c30ce4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "telegram-x": "https://play-lh.googleusercontent.com/cVX0DX8dvrC2Q5A0E3swXM1bjGz2fyuGNrarVG144xNltRAAIipbNVCtzMao9yeFNRCLrO9n0sJmX05ahypGOsM=s0-br30",
+    "telegram": "https://play-lh.googleusercontent.com/PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0=s0-br30",
+    "proton-vpn": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "windscribe": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/ac/d7/30acd72c-1729-5486-10b1-e9f133d8a1cc/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+    "tunnelbear": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/75/97/1e75974c-1f97-8f57-d219-2a24af3421d4/app-icon-regular-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "streisand": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/2c/6a/532c6aa1-eba0-8a9d-1caf-ab5505c12fde/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+    "v2box": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/15/b3/9c15b35c-4b08-1db7-65b3-d27bfce45f3a/V2BoxIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "hiddify": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+    "nekogram": "https://nekogram.app/logo.webp",
+    "plus-messenger": "https://play-lh.googleusercontent.com/tvinmqPRqEdX_C3x319DHieZ6XDUL5PyLZa-8TDJe9gb4d05G9I5zaakv7MOWmXTMQi-Lq5W0yDfUeiHPk9d=s0-br30",
+    "64gram": "https://raw.githubusercontent.com/TDesktop-x64/tdesktop/dev/Telegram/Resources/art/icon256.png"
+  }
+}
