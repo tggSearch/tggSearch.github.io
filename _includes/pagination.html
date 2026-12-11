@@ -1,0 +1,20 @@
+{% if paginator.total_pages > 1 %}
+<nav class="pager" aria-label="教程文章分页">
+  <p class="pager__summary">共 {{ paginator.total_posts }} 篇教程 <span>第 {{ paginator.page }} / {{ paginator.total_pages }} 页</span></p>
+  <div class="pager__controls">
+    {% if paginator.previous_page %}<a class="pager__arrow" href="{{ paginator.previous_page_path | relative_url }}#tutorial-list" rel="prev" aria-label="上一页">← <span>上一页</span></a>{% else %}<span class="pager__arrow is-disabled" aria-disabled="true">← <span>上一页</span></span>{% endif %}
+    <div class="pager__numbers">
+      {% assign last_shown = 0 %}
+      {% assign lower = paginator.page | minus: 1 %}{% assign upper = paginator.page | plus: 1 %}
+      {% for number in (1..paginator.total_pages) %}
+        {% if number == 1 or number == paginator.total_pages or number >= lower and number <= upper %}
+          {% assign gap = number | minus: last_shown %}{% if gap > 1 %}<span class="pager__ellipsis" aria-hidden="true">…</span>{% endif %}
+          {% if number == paginator.page %}<span class="pager__number is-current" aria-current="page" aria-label="当前第 {{ number }} 页">{{ number }}</span>{% else %}{% assign number_path = site.paginate_path | replace: ':num', number | append: '/' %}{% if number == 1 %}{% assign number_path = '/' %}{% endif %}<a class="pager__number" href="{{ number_path | relative_url }}#tutorial-list" aria-label="前往第 {{ number }} 页">{{ number }}</a>{% endif %}
+          {% assign last_shown = number %}
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% if paginator.next_page %}<a class="pager__arrow" href="{{ paginator.next_page_path | relative_url }}#tutorial-list" rel="next" aria-label="下一页"><span>下一页</span> →</a>{% else %}<span class="pager__arrow is-disabled" aria-disabled="true"><span>下一页</span> →</span>{% endif %}
+  </div>
+</nav>
+{% endif %}

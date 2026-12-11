@@ -1,0 +1,19 @@
+{% capture seo_existing %}{% seo title=false %}{% endcapture %}
+{% assign seo_base = seo_existing | split: '<script type="application/ld+json">' | first %}
+{% assign seo_old_canonical = seo_base | split: '<link rel="canonical" href="' | last | split: '"' | first %}
+{% capture seo_canonical %}{% include canonical-url.html item=page %}{% endcapture %}
+{% assign seo_canonical = seo_canonical | strip %}
+{% if paginator.page > 1 %}{% assign seo_canonical = page.url | absolute_url %}{% endif %}
+{% capture seo_old_href %}href="{{ seo_old_canonical }}"{% endcapture %}{% capture seo_new_href %}href="{{ seo_canonical }}"{% endcapture %}
+{% capture seo_old_content %}content="{{ seo_old_canonical }}"{% endcapture %}{% capture seo_new_content %}content="{{ seo_canonical }}"{% endcapture %}
+{% assign seo_base = seo_base | replace: seo_old_href, seo_new_href | replace: seo_old_content, seo_new_content %}
+{% if paginator.page > 1 %}
+  {% capture seo_archive_title %}教程归档 · 第 {{ paginator.page }} 页{% endcapture %}
+  {% capture seo_old_title %}content="{{ page.title | escape }}"{% endcapture %}{% capture seo_new_title %}content="{{ seo_archive_title | escape }}"{% endcapture %}
+  {% assign seo_base = seo_base | replace: seo_old_title, seo_new_title %}
+{% endif %}
+{{ seo_base }}
+<meta name="robots" content="max-image-preview:large">
+<link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | absolute_url }}">
+<link rel="alternate" type="application/json" title="探格教程公开内容索引" href="{{ '/knowledge.json' | absolute_url }}">
+{% include structured-data.html canonical=seo_canonical %}

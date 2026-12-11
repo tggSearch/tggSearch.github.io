@@ -1,0 +1,100 @@
+{
+  "telegram": [
+    {
+      "url": "/docs/302.html?target=https://telegram.org/android",
+      "label": "安卓下载"
+    },
+    {
+      "url": "/docs/302.html?target=https://telegram.org",
+      "label": "官网"
+    },
+    {
+      "url": "/docs/302.html?target=https://web.telegram.org",
+      "label": "网页版"
+    },
+    {
+      "url": "/docs/302.html?target=https://t.me/chinaDianBaoFans",
+      "label": "官方群"
+    }
+  ],
+  "twitter": [
+    {
+      "url": "/docs/302.html?target=https://twitter.cn.uptodown.com/android/download",
+      "label": "安卓下载"
+    },
+    {
+      "url": "/docs/302.html?target=https://x.com",
+      "label": "官网"
+    },
+    {
+      "url": "/docs/302.html?target=https://twitter.com/idanhua",
+      "label": "关注我们"
+    }
+  ],
+  "youtube": [
+    {
+      "url": "/docs/302.html?target=https://youtube.en.uptodown.com/android",
+      "label": "安卓下载"
+    },
+    {
+      "url": "/docs/302.html?target=https://youtube.com",
+      "label": "官网"
+    },
+    {
+      "url": "/docs/302.html?target=https://www.youtube.com/@aiDigitalMan",
+      "label": "关注我们"
+    }
+  ],
+  "exchange": [
+    {
+      "url": "/docs/302.html?target=https://www.okx.com/join/90884854",
+      "label": "欧易"
+    },
+    {
+      "url": "/docs/302.html?target=https://www.binance.com/join?ref=betrys",
+      "label": "币安"
+    },
+    {
+      "url": "/docs/302.html?target=https://www.huobi-kol.me/invite/zh-cn/1g?invite_code=xgf98223",
+      "label": "火币"
+    },
+    {
+      "url": "/docs/302.html?target=https://www.gate.io/signup/UllHXA0J/ab10?ref_type=103",
+      "label": "GateIO"
+    }
+  ],
+  "account": [],
+  "line": [
+    {
+      "url": "/docs/302.html?target=https://line.cn.uptodown.com/android",
+      "label": "安卓下载"
+    },
+    {
+      "url": "/docs/302.html?target=https://line.me/",
+      "label": "官网"
+    },
+    {
+      "url": "/docs/302.html?target=https://chromewebstore.google.com/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc?utm_source=chrome-ntp-icon",
+      "label": "网页版"
+    }
+  ],
+  "gmail": [
+    {
+      "url": "/docs/302.html?target=https://apkpure.com/gmail/com.google.android.gm",
+      "label": "安卓下载"
+    },
+    {
+      "url": "/docs/302.html?target=https://gmail.com",
+      "label": "官网"
+    },
+    {
+      "url": "/docs/302.html?target=https://tggsearch.shop?from=10664&cid=25&mid=37",
+      "label": "自助购买"
+    }
+  ],
+  "chatgpt": [],
+  "facebook": [],
+  "chrome": [],
+  "netflix": [],
+  "threads": []
+}

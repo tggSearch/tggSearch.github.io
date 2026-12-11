@@ -1,0 +1,11 @@
+{% assign show_shortcuts = true %}{% if page.no_button == 'yes' and page.collection != 'posts' %}{% assign show_shortcuts = false %}{% endif %}
+{% if site.data.site.primary_action.enabled != false and show_shortcuts %}
+<aside class="reward-float" aria-label="红包活动与官方商城" data-reward-float hidden>
+  <button class="reward-float__close" type="button" aria-label="关闭快捷入口">×</button>
+  <a class="reward-float__gift" href="{{ site.data.site.primary_action.url | relative_url }}" rel="sponsored" aria-label="领取红包，查看活动说明，奖励以活动条件为准">
+    <img src="/assets/img/brand/reward-gift.webp" alt="" width="30" height="30">
+    <span>领取红包</span>
+  </a>
+  <a class="reward-float__shop" href="https://tggsearch.shop/" target="_blank" rel="sponsored noopener noreferrer" aria-label="TGG官方商城，在新窗口打开"><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 9h16l-1 12H5L4 9Z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/><path d="M9 13h6"/></svg><span>TGG官方商城</span></a>
+</aside>
+{% endif %}

@@ -1,0 +1,461 @@
+{
+  "verified": "2026-12-11",
+  "topics": [
+    {
+      "id": "download",
+      "name": "软件下载与安装",
+      "description": "官方客户端下载、系统要求、安装与更新。"
+    },
+    {
+      "id": "china",
+      "name": "国内使用与环境",
+      "description": "先核对地区支持，再检查系统、登录与网络报错。"
+    },
+    {
+      "id": "account",
+      "name": "注册与账号登录",
+      "description": "注册、验证码、登录失败与账号设置。"
+    },
+    {
+      "id": "membership",
+      "name": "会员开通与购买",
+      "description": "官方套餐、开通入口、续费取消与账单问题。"
+    },
+    {
+      "id": "troubleshooting",
+      "name": "使用问题与排错",
+      "description": "安装失败、无法登录、额度与功能异常。"
+    },
+    {
+      "id": "coding",
+      "name": "Codex 与 AI 编程",
+      "description": "Codex、Cursor、Claude Code 的安装和使用。"
+    },
+    {
+      "id": "models",
+      "name": "AI 助手与软件",
+      "description": "ChatGPT、Claude、DeepSeek、豆包、Kimi、千问。"
+    },
+    {
+      "id": "prompt",
+      "name": "使用技巧与资源",
+      "description": "提问方法、软件指导与任务提示词。"
+    },
+    {
+      "id": "local",
+      "name": "本地 AI 软件",
+      "description": "Ollama、LM Studio 的安装与模型运行。"
+    },
+    {
+      "id": "advanced",
+      "name": "开发与进阶",
+      "description": "API、MCP、知识库和工作流，按需深入。"
+    }
+  ],
+  "resources": [
+    {
+      "id": "chatgpt-download",
+      "name": "ChatGPT 官方下载",
+      "url": "https://chatgpt.com/download/",
+      "topics": [
+        "download",
+        "models",
+        "coding"
+      ],
+      "description": "选择官方桌面端或移动端入口；Codex 桌面入口与产品整合情况请查看页面当前说明。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "codex-plan",
+      "name": "Codex 使用与账号套餐",
+      "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+      "topics": [
+        "coding",
+        "membership",
+        "account"
+      ],
+      "description": "了解 Codex 的账号与套餐条件；安装完成后，再按官方说明确认登录方式和使用额度。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "openai-regions",
+      "name": "OpenAI 地区支持与登录提示",
+      "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+      "topics": [
+        "china",
+        "account",
+        "troubleshooting",
+        "coding"
+      ],
+      "description": "在中国使用前先查官方支持地区。下载安装不等于账号可用；遇到地区错误先核对官方支持范围。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "chatgpt-plans",
+      "name": "ChatGPT 会员与官方开通入口",
+      "url": "https://chatgpt.com/pricing/",
+      "topics": [
+        "membership",
+        "models"
+      ],
+      "description": "比较当前官方套餐并进入开通流程。实际价格、币种、税费、付款方式及可用地区以结算页为准。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "claude-download",
+      "name": "Claude 官方下载",
+      "url": "https://claude.com/download",
+      "topics": [
+        "download",
+        "models"
+      ],
+      "description": "查找 Claude 客户端与适用设备，按官方页面选择下载版本。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "cursor-download",
+      "name": "Cursor 官方下载安装",
+      "url": "https://cursor.com/download",
+      "topics": [
+        "download",
+        "coding"
+      ],
+      "description": "AI 编程软件的客户端下载入口，安装前核对操作系统与设备要求。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "deepseek-app",
+      "name": "DeepSeek 官方 App 下载",
+      "url": "https://download.deepseek.com/",
+      "topics": [
+        "download",
+        "models",
+        "china"
+      ],
+      "description": "从官方入口选择移动端应用，适合查找下载、安装与首次使用入口。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "doubao",
+      "name": "豆包 AI 助手",
+      "url": "https://www.doubao.com/",
+      "topics": [
+        "models",
+        "china"
+      ],
+      "description": "豆包官方软件入口，从页面查找应用下载和日常使用功能。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi AI 助手",
+      "url": "https://www.kimi.com/",
+      "topics": [
+        "models",
+        "china"
+      ],
+      "description": "Kimi 官方入口，了解文档处理、对话及当前提供的软件功能。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "qianwen",
+      "name": "千问 AI 助手",
+      "url": "https://www.qianwen.com/",
+      "topics": [
+        "models",
+        "china"
+      ],
+      "description": "千问官方软件入口，查找当前客户端和功能说明。",
+      "level": "入门",
+      "source": "官方入口",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "openai-models",
+      "name": "OpenAI 模型文档",
+      "url": "https://developers.openai.com/api/docs/models",
+      "topics": [
+        "models",
+        "advanced"
+      ],
+      "description": "官方模型目录与能力说明；选型前先看当前可用模型和适用范围。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "claude",
+      "name": "Claude 开发文档",
+      "url": "https://platform.claude.com/docs/en/home",
+      "topics": [
+        "models",
+        "advanced"
+      ],
+      "description": "Claude 平台的模型、API 与开发入口，适合查阅官方接入说明。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini API 文档",
+      "url": "https://aistudio.google.com/docs",
+      "topics": [
+        "models",
+        "advanced"
+      ],
+      "description": "Google 的 Gemini API 文档入口，包含应用开发与多模态相关内容。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek API 文档",
+      "url": "https://api-docs.deepseek.com/",
+      "topics": [
+        "models",
+        "advanced"
+      ],
+      "description": "从首次 API 调用开始，查阅模型、请求格式和错误处理说明。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen 官方文档",
+      "url": "https://qwen.readthedocs.io/en/latest/",
+      "topics": [
+        "models",
+        "local"
+      ],
+      "description": "通义千问的入门、运行、部署与量化文档，适合了解开放模型实践。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "transformers",
+      "name": "Hugging Face Transformers",
+      "url": "https://huggingface.co/docs/transformers/index",
+      "topics": [
+        "models",
+        "local"
+      ],
+      "description": "Transformers 官方文档，适合进一步学习模型加载与开发。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "prompting",
+      "name": "OpenAI 提示词指南",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "topics": [
+        "prompt"
+      ],
+      "description": "了解如何组织任务指令、提供上下文并约束输出。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "openai-tools",
+      "name": "OpenAI 工具调用文档",
+      "url": "https://developers.openai.com/api/docs/guides/tools",
+      "topics": [
+        "advanced"
+      ],
+      "description": "官方工具能力与集成入口，适合学习模型如何与外部功能配合。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP 官方介绍",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "topics": [
+        "advanced"
+      ],
+      "description": "理解 AI 应用连接外部工具与数据源的协议及基本概念。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph 官方文档",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "topics": [
+        "advanced"
+      ],
+      "description": "学习智能体状态、流程编排和持久化等工程能力。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "rag",
+      "name": "LangChain RAG 指南",
+      "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "topics": [
+        "advanced"
+      ],
+      "description": "围绕检索增强生成学习知识库问答的基本思路与示例。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "dify",
+      "name": "Dify 官方文档",
+      "url": "https://docs.dify.ai/en/home",
+      "topics": [
+        "advanced"
+      ],
+      "description": "应用、工作流与知识库的官方文档入口，适合对照功能逐步实践。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama 官方文档",
+      "url": "https://docs.ollama.com/",
+      "topics": [
+        "local",
+        "download"
+      ],
+      "description": "了解如何在自己的电脑上运行模型，以及相关应用与模型接口。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM 官方文档",
+      "url": "https://docs.vllm.ai/en/latest/",
+      "topics": [
+        "local",
+        "advanced"
+      ],
+      "description": "面向模型推理与部署的安装、服务和开发文档。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio 官方文档",
+      "url": "https://lmstudio.ai/docs/app",
+      "topics": [
+        "local",
+        "download"
+      ],
+      "description": "桌面本地模型的下载、运行与文档聊天等功能指南。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code 官方文档",
+      "url": "https://code.claude.com/docs/en/overview",
+      "topics": [
+        "coding",
+        "advanced"
+      ],
+      "description": "从快速开始、项目上下文到常见编程工作流，查阅工具的官方用法。",
+      "level": "入门",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    },
+    {
+      "id": "agent-learning",
+      "name": "OpenAI 智能体学习入口",
+      "url": "https://developers.openai.com/tracks/building-agents",
+      "topics": [
+        "advanced",
+        "coding"
+      ],
+      "description": "围绕构建智能体查找官方学习材料，逐步理解模型、工具与验证的关系。",
+      "level": "进阶",
+      "source": "官方文档",
+      "verified": "2026-12-11"
+    }
+  ],
+  "paths": [
+    {
+      "name": "先把软件装好",
+      "description": "从系统与官方安装包开始，确认地区支持和账号条件，再完成首次使用。",
+      "steps": [
+        "选择软件与设备版本",
+        "核对国内使用条件",
+        "安装、登录并测试"
+      ],
+      "topic": "download"
+    },
+    {
+      "name": "准备开通会员",
+      "description": "按实际功能需求比较官方套餐，再确认支付、续费和取消规则。",
+      "steps": [
+        "确认免费版是否够用",
+        "查看官方套餐与付款条件",
+        "核对额度、续费与取消"
+      ],
+      "topic": "membership"
+    },
+    {
+      "name": "遇到问题找教程",
+      "description": "记录软件、系统、版本和完整报错，逐步定位安装与使用问题。",
+      "steps": [
+        "记录环境和报错",
+        "核对官方支持说明",
+        "按步骤排查并验证"
+      ],
+      "topic": "troubleshooting"
+    }
+  ],
+  "shop_products": [
+    {
+      "name": "ChatGPT Plus 月卡充值",
+      "url": "https://tggsearch.shop/products/6af41b88c3e7f602438df221",
+      "description": "商城当前标注需电脑操作；Codex 的可用权益与额度另以官方套餐说明为准。"
+    },
+    {
+      "name": "ChatGPT Go 月卡充值",
+      "url": "https://tggsearch.shop/products/6af41b88c3e7f602438df220",
+      "description": "查看月卡充值规格、交付方式与使用条件。"
+    },
+    {
+      "name": "Claude Pro 月卡充值",
+      "url": "https://tggsearch.shop/products/6af41b87c3e7f602438df21f",
+      "description": "查看 Claude Pro 充值卡密规格与交付说明。"
+    },
+    {
+      "name": "Gemini 成品号",
+      "url": "https://tggsearch.shop/products/6af41b87c3e7f602438df21e",
+      "description": "商城当前为 12 个月 Pixel 成品号商品；请核对权益期限及账号交付条件。"
+    }
+  ]
+}

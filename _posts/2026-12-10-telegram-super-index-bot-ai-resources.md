@@ -3,6 +3,9 @@ title: telegram 超级 索引 机器人：想玩 AI，却不知道去哪找有�
 description: 从 AI 头像、提示词到创作工作流，分享更具体的 Telegram 资源搜索思路，也介绍我们的搜索入口。
 keywords: telegram 超级 索引 机器人, Telegram资源搜索, 有趣的资源, AI资源
 canonical_url: 'https://tggsearch.github.io/docs/telegram-super-index-bot-ai-resources.html'
+cover: /assets/img/guides/telegram-super-index-bot-ai-resources.svg
+cover_alt: AI 创作资源主题插图
+image: /assets/img/guides/telegram-super-index-bot-ai-resources.svg
 categories: [ telegram ]
 ---
 

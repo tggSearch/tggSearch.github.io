@@ -3,6 +3,9 @@ title: Telegram 访问超过 200 怎么解除？群组频道链接一直转圈�
 description: 搜索“Telegram访问超过200解除”却找不到明确答案？本文说明200次限制说法的来源、链接一直转圈的排查方法，以及如何用我们的Telegram搜索入口先筛选群组和频道。
 keywords: Telegram访问超过200解除, Telegram访问200次限制, 电报200限制怎么解除, Telegram群组链接一直转圈, Telegram频道打不开, Telegram搜索机器人
 canonical_url: 'https://tggsearch.github.io/docs/telegram-200-visit-limit.html'
+cover: /assets/img/guides/telegram-200-visit-limit.svg
+cover_alt: 访问限制排查主题插图
+image: /assets/img/guides/telegram-200-visit-limit.svg
 categories: [ telegram ]
 ---
 
@@ -21,6 +24,8 @@ categories: [ telegram ]
 [Telegram 官方错误处理文档](https://core.telegram.org/api/errors)说明，操作请求过于频繁时可能收到要求等待的错误；其中 `FLOOD_WAIT_X` 表示需要等待相应秒数。该文档没有将这里讨论的现象统一定义为“访问满 200 次就限制 24 小时”。仅凭界面转圈，也不能确定就是触发了限流。
 
 ## Telegram 访问超过 200 怎么解除？先按这几步排查
+
+![Telegram 群组链接无法打开的四种情况：等待提示、单个链接失效、网络异常与连续浏览后的加载问题](/assets/img/guides/telegram-access-check.svg)
 
 ### 1. 暂停连续点击，查看有没有明确提示
 

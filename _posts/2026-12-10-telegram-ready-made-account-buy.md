@@ -3,6 +3,9 @@ title: telegram 成品 号 购买：想早点用上电报，先把这几件事�
 description: 想用 Telegram 看 AI 创作、找兴趣频道，却卡在账号这一步？聊聊成品号购买前值得了解的交付方式、登录条件和售后问题，附我们的平台入口。
 keywords: telegram 成品 号 购买, Telegram成品号购买, 电报账号购买, tggsearch
 canonical_url: 'https://tggsearch.github.io/docs/telegram-ready-made-account-buy.html'
+cover: /assets/img/guides/telegram-ready-made-account-buy.svg
+cover_alt: 账号准备指南主题插图
+image: /assets/img/guides/telegram-ready-made-account-buy.svg
 categories: [ telegram ]
 ---
 

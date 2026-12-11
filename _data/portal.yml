@@ -1,0 +1,56 @@
+problems:
+  - name: 注册与登录
+    icon: register
+    query: 注册
+    description: 新账号、登录与设备验证
+  - name: 收不到验证码
+    icon: code
+    query: 验证码
+    description: 短信、邮箱与登录验证
+  - name: 软件下载
+    icon: download
+    query: 下载
+    description: 手机、电脑与网页版
+  - name: 账号安全
+    icon: security
+    query: 安全
+    description: 两步验证与账号保护
+  - name: 限制与申诉
+    icon: limit
+    query: 限制
+    description: 私聊、入群与访问异常
+  - name: 群组与频道
+    icon: groups
+    query: 群
+    description: 搜群、频道与社群发现
+  - name: 会员与订阅
+    icon: premium
+    query: 会员
+    description: Premium 与订阅指南
+  - name: 视频与媒体
+    icon: video
+    query: 视频
+    description: 播放、保存与画质设置
+  - name: 网络与连接
+    icon: network
+    query: 网络
+    description: 连接问题与网络工具
+  - name: AI 与创作
+    icon: ai
+    query: AI
+    description: AI 工具与创作资源
+  - name: 邮箱与收信
+    icon: email
+    query: 邮箱
+    description: 邮箱绑定与邮件问题
+  - name: 数字资产入门
+    icon: coins
+    query: 币
+    description: 平台操作与基础知识
+featured:
+  - slug: telegram-no-verification-code-2027
+    label: 验证码技术排查
+  - slug: telegram-super-index-bot-ai-resources
+    label: AI 与创作
+  - slug: telegram-ready-made-account-buy
+    label: 账号指南

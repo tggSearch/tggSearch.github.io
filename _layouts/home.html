@@ -4,99 +4,24 @@ title:  海外软件技术教程
 description: 提供全球软件技术交流知识，涵盖电报、纸飞机、推特等多个海外平台，深入探讨油管、YouTube、Facebook等内容。欧易和币安的使用教程，节点返佣等实用信息全面解读。如需技术支持，请添加技术客服QQ：技术客服1:1702242347，技术客服2:2928893676，技术客服3:2136868442，技术客服4:3912569045，请右下角联系。
 ---
 
-<div class="home-shell">
-  <form class="home-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
-    <span class="home-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
-    <label class="sr-only" for="home-search-input">搜索全部教程</label>
-    <input id="home-search-input" type="search" name="q" placeholder="搜索 252 篇教程，例如：电报验证码、推特下载…" autocomplete="off" enterkeyhint="search">
-    <button type="submit">搜索教程 <span aria-hidden="true">→</span></button>
-  </form>
-
-  {{ content }}
-
-  <section class="home-section">
-    <div class="section-heading">
-      <div><span class="eyebrow">Topics</span><h2>按主题浏览</h2></div>
-      <a href="{{ '/search.html' | relative_url }}">查找文章</a>
-    </div>
-    {% include category-grid.html %}
-  </section>
-
-  <section class="home-section">
-  <div class="section-heading"><div><span class="eyebrow">Latest</span><h2>最新文章</h2></div></div>
-  <div class="post-grid">
-    {% for post in paginator.posts %}
-      {% include post-card.html post=post %}
-    {% endfor %}
+<div class="home-shell directory-home">
+  <div class="portal-masthead"><div><span class="eyebrow">TGGSEARCH / 教程与工具导航</span><h1>海外软件教程导航</h1><p>平台指南、常见问题、实用工具，一站找到。</p></div>
+    <form class="home-search portal-search" action="/search.html" method="get" role="search"><label class="sr-only" for="home-search-input">搜索全部教程</label><span class="portal-search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg></span><input id="home-search-input" name="q" type="search" required maxlength="200" placeholder="搜索平台、教程或你遇到的问题" aria-describedby="search-hint" enterkeyhint="search"><button type="submit">搜索<span class="search-long-label">教程</span> <span aria-hidden="true">→</span></button></form><p id="search-hint" class="portal-search-hint">试试：<a href="/search.html?q=验证码">收不到验证码</a><a href="/search.html?q=下载">软件下载</a><a href="/search.html?q=Telegram">Telegram 入门</a></p>
   </div>
-  
-  <div class="mt-5">
-    <!-- Pagination links -->
-    {% if paginator.total_pages > 1 %}
-        <ul class="pagination"> 
-            {% if paginator.previous_page %}
-                <li class="page-item"><a class="page-link" href="{{ paginator.previous_page_path | append: '/'| replace: '//', '/' }}">&laquo;</a></li>
-            {% else %}
-                <li class="page-item disabled"><span class="prev page-link">&laquo;</span></li>
-            {% endif %}
-
-            {% assign num_pages_to_display = 2 %}
-            {% assign half_num_pages = num_pages_to_display | divided_by: 2 %}
-            {% assign start_page = paginator.page | minus: half_num_pages | max: 1 %}
-            {% assign end_page = paginator.page | plus: half_num_pages | min: paginator.total_pages %}
-
-            {% if start_page > 1 %}
-                <li class="page-item"><a class="page-link" href="{{site.url}}/">1</a></li>
-                {% if start_page > 1 %}
-                    <li class="page-item disabled"><span class="webjeda page-link">...</span></li>
-                {% endif %}
-            {% endif %}
-
-            {% for page in (start_page..end_page) %}
-              {% if page> 0 and page <= paginator.total_pages %}
-                  {% if page == paginator.page %}
-                      <li class="page-item disabled"><span class="webjeda page-link">{{ page }}</span></li>
-                  {% elsif page == 1 %}
-                      <li class="page-item"><a class="page-link" href="{{site.url}}">{{ page }}</a></li>
-                  {% else %}
-                      <li class="page-item"><a class="page-link" href="/{{ site.paginate_path | replace: ':num', page }}/">{{ page }}</a></li>
-                  {% endif %}
-              {% endif %}
-            {% endfor %}
-
-            {% if end_page < paginator.total_pages %}
-                {% assign penultimate_page = paginator.total_pages | minus: 1 %}
-                {% if end_page < penultimate_page %}
-                    <li class="page-item disabled"><span class="webjeda page-link">...</span></li>
-                {% endif %}
-                <li class="page-item"><a class="page-link" href="/{{ site.paginate_path | replace: '//', '/' | replace: ':num', paginator.total_pages }}/">{{ paginator.total_pages }}</a></li>
-            {% endif %}
-
-            {% if paginator.next_page %}
-                <li class="page-item"><a class="page-link" href="{{ paginator.next_page_path | replace: '//', '/' }}/">&raquo;</a></li>
-            {% else %}
-                <li class="page-item disabled"><span class="next page-link">&raquo;</span></li>
-            {% endif %}
-        </ul>
-    {% endif %}
-  </div>  
-  </section>
-
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Blog",
-      "name": {{ site.data.site.home_title | default: site.title | jsonify }},
-      "description": {{ site.data.site.description | default: site.description | jsonify }},
-      "url": "{{ site.url }}",
-      "publisher": {
-        "@type": "Organization",
-        "name": {{ site.data.site.site_name | default: site.author | jsonify }},
-        "logo": {
-          "@type": "ImageObject",
-          "url": "{{ site.url }}/assets/img/logo.png"
-        }
-      }
-    }
-    </script>
+  <nav class="channel-navigation" aria-label="平台频道">{% for category in site.data.categories.categories %}{% assign channel_icon = '/assets/img/' | append: category.icon %}{% if category.icon contains '/' %}{% assign channel_icon = category.icon %}{% endif %}<a href="/{{ category.id }}.html" style="--channel-color: {{ category.color }}"><span class="platform-icon"><img src="{{ channel_icon }}" alt="" width="32" height="32"></span><span>{{ category.short_name }}<small>{{ category.description }}</small></span><b aria-hidden="true">›</b></a>{% endfor %}</nav>
+  <section class="topic-directory" aria-labelledby="directory-title"><div class="directory-label"><h2 id="directory-title">按问题找教程</h2><span>从你遇到的问题开始</span></div><div class="problem-links">{% for problem in site.data.portal.problems %}<a href="/search.html?q={{ problem.query | url_encode }}"><span class="topic-art topic-art--{{ forloop.index0 }}" aria-hidden="true"></span><div><strong>{{ problem.name }}</strong><span>{{ problem.description }}</span></div></a>{% endfor %}</div></section>
+  {% if paginator.page == 1 or paginator == nil %}<section class="home-ai-panel" aria-label="AI 学习中心"><div><span class="eyebrow">AI LEARNING</span><h2>AI 软件怎么装、怎么用？</h2><p>官方下载、国内安装、账号登录、会员开通与常见问题，一站查找。</p></div><div class="home-ai-panel__links"><a href="/ai.html?topic=download">软件下载与安装 →</a><a href="/ai.html?topic=membership">会员开通与购买 →</a><a href="/ai.html#prompt-builder">任务提示词工具 →</a><a class="home-ai-panel__all" href="/ai.html">进入 AI 学习中心 ↗</a></div></section>{% endif %}
+  {% if paginator.page == 1 or paginator == nil %}
+  <div class="portal-front-grid">
+    <section class="front-picks"><div class="portal-block-heading"><h2>精选教程</h2><span>值得先看的实用指南</span></div><div class="featured-grid">{% for item in site.data.portal.featured %}{% assign selected = site.posts | where: 'slug', item.slug | first %}{% if selected %}<article><a href="{{ selected.url }}"><img src="{{ selected.cover }}" alt="{{ selected.cover_alt }}" width="1200" height="675"><span class="pick-label">{{ item.label }}</span><h3>{{ selected.title }}</h3></a></article>{% endif %}{% endfor %}</div></section>
+    <aside class="front-help"><h2>常用入口</h2><a href="https://t.me/chineseSearchService"><img src="/assets/img/brand/search.webp" alt="" width="64" height="64"><div><strong>Telegram 搜索入口 ↗</strong><span>寻找群组、频道与兴趣社群</span></div></a><a href="/downloads.html"><img src="/assets/img/brand/download.webp" alt="" width="64" height="64"><div><strong>软件下载中心 →</strong><span>Telegram、Clash 与多平台下载渠道</span></div></a><a href="/about.html"><img src="/assets/img/brand/help.webp" alt="" width="64" height="64"><div><strong>帮助与联系 →</strong><span>了解本站与反馈问题</span></div></a></aside>
+  </div>
+  <div class="portal-block-heading channel-section-heading"><h2>平台教程频道</h2><span>按平台阅读，从入门到进阶</span></div>
+  <div class="channel-panels">{% for category in site.data.categories.categories %}{% assign channel_posts = site.categories[category.id] %}{% if channel_posts.size > 0 %}
+    <section class="channel-panel" style="--channel-color: {{ category.color }}"><header><h2>{% assign channel_icon = "/assets/img/" | append: category.icon %}{% if category.icon contains "/" %}{% assign channel_icon = category.icon %}{% endif %}<img class="channel-heading-icon" src="{{ channel_icon }}" alt="" width="30" height="30" loading="lazy">{{ category.name }}</h2><a href="/{{ category.id }}.html">全部 {{ channel_posts.size }} 篇 →</a></header>{% if channel_posts.size >= 5 %}<div class="channel-subnav"><a href="/search.html?q={{ category.short_name | append: ' 注册' | url_encode }}">注册入门</a><a href="/search.html?q={{ category.short_name | append: ' 下载' | url_encode }}">下载使用</a><a href="/search.html?q={{ category.short_name | append: ' 账号' | url_encode }}">账号问题</a></div>{% endif %}<ul>{% for post in channel_posts limit: 5 %}<li><a href="{{ post.url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul></section>
+  {% endif %}{% endfor %}</div>
+  {% endif %}
+  <section class="portal-updates" id="tutorial-list" tabindex="-1"><div class="portal-block-heading"><h2>{% if paginator.page > 1 %}教程归档 · 第 {{ paginator.page }} 页{% else %}最近更新{% endif %}</h2><a href="/search.html">搜索全部教程 →</a></div><div class="update-list">{% for post in paginator.posts %}<article><span class="update-category">{% assign category_id = post.categories | first %}{% assign category = site.data.categories.categories | where: 'id', category_id | first %}{{ category.short_name | default: category_id }}</span><a href="{{ post.url }}">{{ post.title | escape }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%m-%d' }}</time></article>{% endfor %}</div>
+  {% include pagination.html %}
+</section>
 </div>

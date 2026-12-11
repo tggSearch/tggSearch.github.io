@@ -1,0 +1,9 @@
+<footer class="portal-footer" aria-label="网站页脚">
+  <div class="portal-footer__main">
+    <div class="portal-footer__brand"><a class="footer-brand" href="/"><img src="{{ site.data.site.logo | relative_url }}" alt="" width="38" height="38"><strong>{{ site.data.site.site_name }}</strong></a><p>{{ site.data.site.footer.description }}</p><span>平台教程 · 问题解答 · 实用工具</span></div>
+    <nav aria-label="页脚教程频道"><h2>教程频道</h2><div class="footer-link-grid">{% for category in site.data.categories.categories limit: 8 %}<a href="/{{ category.id }}.html">{{ category.short_name }}</a>{% endfor %}</div></nav>
+    <nav aria-label="页脚常用服务"><h2>常用入口</h2><a href="/downloads.html">软件下载中心</a><a href="/ai.html">AI 学习中心</a><a href="/search.html">搜索全部教程</a><a href="https://t.me/chineseSearchService">Telegram 搜索入口 ↗</a><a href="/about.html">关于我们与联系</a><a href="/editorial.html">内容与更新说明</a><button class="support-launcher" type="button">在线咨询 <span aria-hidden="true">↗</span></button></nav>
+    <nav class="footer-follow" aria-label="关注我们"><h2>关注我们</h2>{% if site.data.site.social.youtube_url %}<a href="{{ site.data.site.social.youtube_url }}">YouTube ↗</a>{% endif %}{% if site.data.site.social.twitter_url %}<a href="{{ site.data.site.social.twitter_url }}">Twitter / X ↗</a>{% endif %}{% if site.data.site.social.telegram_url %}<a href="{{ site.data.site.social.telegram_url }}">Telegram 社群 ↗</a>{% endif %}</nav>
+  </div>
+  <div class="portal-footer__bottom"><small>© {{ 'now' | date: '%Y' }} {{ site.data.site.footer.copyright }}</small><a href="#main-content">返回顶部 ↑</a></div>
+</footer>

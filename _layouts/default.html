@@ -4,6 +4,7 @@
 <head>
     {% assign is_post = false %}
     {% if page.collection == 'posts' %}{% assign is_post = true %}{% endif %}
+    {% assign is_category = false %}{% if page.category_id %}{% assign is_category = true %}{% endif %}
     {% assign site_settings = site.data.site %}
 
     {% if site.google_analytics %}
@@ -19,10 +20,12 @@
     <!-- Non social metatags -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>{% if page.url == '/' %}{{ site_settings.home_title | default: site.title }}{% else %}{{ page.title }} - {{ site_settings.site_name | default: site.title }}{% endif %}</title>
-    {% seo title=false %}
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="theme-color" content="#0b1220">
+    <title>{% if paginator.page > 1 %}教程归档 · 第 {{ paginator.page }} 页 - {{ site_settings.site_name | default: site.title }}{% elsif page.url == '/' %}{{ site_settings.home_title | default: site.title }}{% else %}{{ page.title }} - {{ site_settings.site_name | default: site.title }}{% endif %}</title>
+    {% include seo-head.html %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#315ee8">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="360-site-verification" content="326d473c57a51b6a3b6eaab0e0b9db77" />
     <meta name="baidu-site-verification" content="codeva-zL4caVEOkw" />
@@ -44,7 +47,7 @@
         
         <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | absolute_url }}">
     </head>
-    <body>
+    <body{% if paginator or page.url == '/' %} class="portal-page"{% elsif page.ai_center %} class="ai-page"{% elsif is_post %} class="article-page"{% elsif is_category %} class="category-page"{% else %} class="content-page"{% endif %}>
         
         {% include site-header.html %}
         
@@ -61,24 +64,18 @@
         {% assign page-tagline = page.description | escape  %}
         {% endif %}
         
-        <section class="page-header{% if page.layout == 'home' %} page-header--home{% endif %}">
+        {% unless paginator or page.url == '/' or is_category or page.ai_center or page.software_market %}
+        <section class="page-header{% if is_post %} page-header--article{% endif %}{% if page.layout == 'home' %} page-header--home{% endif %}">
           <div class="page-header__inner">
             {% if page.layout != 'home' %}
             <nav class="breadcrumbs" aria-label="面包屑">
-              <a href="{{ '/' | relative_url }}">首页</a><span aria-hidden="true">/</span><span>{{ page.title | escape }}</span>
+              <a href="{{ '/' | relative_url }}">首页</a><span aria-hidden="true">/</span><span>{% if is_post %}{% assign article_category = page.categories | first %}{% assign article_category_data = site.data.categories.categories | where: "id", article_category | first %}{{ article_category_data.name | default: "实用教程" }}{% else %}{{ page.title | escape }}{% endif %}</span>
             </nav>
             {% endif %}
-            <h1 class="project-name">{% if page.layout == 'home' %}{{ site_settings.home_title | default: page-title }}{% else %}{{ page-title }}{% endif %}</h1>
-            <h2 class="project-tagline">{{ page-tagline }}</h2>
-            <!-- <a href="/docs/okx-install.html" class="btn">🎁欧易1-20美金盲盒领取🎁</a><a href="/docs/302.html?target=https://t.me/chineseSearchService" class="btn">中文电报导航群</a> -->
-            <!-- Post tagline -->
-            {% if page.no_button != 'yes' %}
-            {% if site_settings.primary_action.enabled != false %}<a href="{{ site_settings.primary_action.url | default: '/docs/okx-install.html' }}" class="btn">{{ site_settings.primary_action.label | default: '查看推荐教程' }}</a>{% endif %}
-            {% if site_settings.secondary_action.enabled != false %}<a href="{{ site_settings.secondary_action.url | default: '/about.html' }}" class="btn">{{ site_settings.secondary_action.label | default: '了解更多' }}</a>{% endif %}
-            {% endif %}
-
+            <h1 class="project-name" id="article-title">{% if page.layout == 'home' %}{{ site_settings.home_title | default: page-title }}{% else %}{{ page-title }}{% endif %}</h1>
+            <p class="project-tagline">{{ page-tagline }}</p>
             {% if is_post %}
-            <h2 class="project-date">
+            <p class="project-date">
                 <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
                     {% assign date_format = site.cayman-blog.date_format | default: "%b %-d, %Y" %}
                     {{ page.date | date: date_format }}
@@ -87,77 +84,34 @@
                 {% if page_author %}
                 • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ page_author }}</span></span>
                 {% endif %}
-            </h2>
+                <span class="reading-duration" data-reading-time></span>
+            </p>
             {% endif %}
-            <!-- End: Post tagline -->
           </div>
         </section>
         
-        <section class="main-content">
+        {% endunless %}
+        <main class="main-content" id="main-content">
 
-            {% if is_post %}<article class="article-content" itemscope itemtype="https://schema.org/BlogPosting"><div itemprop="articleBody">{% endif %}
+            {% if is_post %}<div class="article-layout"><article class="article-content" aria-labelledby="article-title"><details class="article-mobile-toc"><summary>本文目录 <span aria-hidden="true">⌄</span></summary><ol data-article-toc></ol></details><div data-reading-body>{% endif %}
+            {% if is_post and page.cover %}<figure class="article-cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" width="1200" height="675" fetchpriority="high"><figcaption>主题插图 · 探格教程</figcaption></figure>{% endif %}
             {{ content }}
             {% if is_post %}</div>
               <footer class="article-footer">
                 <p>最后更新于 {{ page.last_modified_at | default: page.date | date: "%Y-%m-%d" }}</p>
                 <a href="{{ '/' | relative_url }}">返回首页，查看更多教程 <span aria-hidden="true">→</span></a>
               </footer>
-            </article>{% endif %}
+            </article>{% include article-sidebar.html %}</div><script src="/assets/js/article-reading.js" defer></script>{% endif %}
             
-            <footer class="site-footer">
-                <div class="footer-copy">
-                  <strong>{{ site_settings.footer.title | default: site_settings.site_name | default: site.title }}</strong>
-                  <span>{{ site_settings.footer.description | default: site_settings.description | default: site.description }}</span>
-                  <small>© {{ 'now' | date: '%Y' }} {{ site_settings.footer.copyright | default: site.title }}</small>
-                  {% if site_settings.footer.contact_url and site_settings.footer.contact_label %}<a class="footer-contact" href="{{ site_settings.footer.contact_url }}">{{ site_settings.footer.contact_label }}</a>{% endif %}
-                </div>
-                <!-- SVG icons from https://iconmonstr.com -->
-                
-                <!-- Github icon -->
-                {% if site_settings.social.youtube_url %}
-                <span class="my-span-icon">
-                    <a href="{{ site_settings.social.youtube_url }}" aria-label="YouTube" title="YouTube">
-                        <svg lass="my-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48" class="my-svg-icon">
-                            <path d="M 44.898438 14.5 C 44.5 12.300781 42.601563 10.699219 40.398438 10.199219 C 37.101563 9.5 31 9 24.398438 9 C 17.800781 9 11.601563 9.5 8.300781 10.199219 C 6.101563 10.699219 4.199219 12.199219 3.800781 14.5 C 3.398438 17 3 20.5 3 25 C 3 29.5 3.398438 33 3.898438 35.5 C 4.300781 37.699219 6.199219 39.300781 8.398438 39.800781 C 11.898438 40.5 17.898438 41 24.5 41 C 31.101563 41 37.101563 40.5 40.601563 39.800781 C 42.800781 39.300781 44.699219 37.800781 45.101563 35.5 C 45.5 33 46 29.398438 46.101563 25 C 45.898438 20.5 45.398438 17 44.898438 14.5 Z M 19 32 L 19 18 L 31.199219 25 Z"></path>
-                        </svg>
-                    </a>
-                </span>
-                {% endif %}
-                
-                <!-- Twitter icon -->
-                {% if site_settings.social.twitter_url %}
-                <span class="my-span-icon">
-                    <a href="{{ site_settings.social.twitter_url }}" aria-label="Twitter / X" title="Twitter / X">
-                        <svg class="my-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm6.066 9.645c.183 4.04-2.83 8.544-8.164 8.544-1.622 0-3.131-.476-4.402-1.291 1.524.18 3.045-.244 4.252-1.189-1.256-.023-2.317-.854-2.684-1.995.451.086.895.061 1.298-.049-1.381-.278-2.335-1.522-2.304-2.853.388.215.83.344 1.301.359-1.279-.855-1.641-2.544-.889-3.835 1.416 1.738 3.533 2.881 5.92 3.001-.419-1.796.944-3.527 2.799-3.527.825 0 1.572.349 2.096.907.654-.128 1.27-.368 1.824-.697-.215.671-.67 1.233-1.263 1.589.581-.07 1.135-.224 1.649-.453-.384.578-.87 1.084-1.433 1.489z"/></svg>
-                    </a>
-                </span>
-                {% endif %}
-                
-                <!-- Telegram icon -->
-                {% if site_settings.social.telegram_url %}
-                <span class="my-span-icon">
-                    <a href="{{ site_settings.social.telegram_url }}" aria-label="Telegram" title="Telegram">
-                        <svg class="my-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
-                            <path d="M25,2c12.703,0,23,10.297,23,23S37.703,48,25,48S2,37.703,2,25S12.297,2,25,2z M32.934,34.375	c0.423-1.298,2.405-14.234,2.65-16.783c0.074-0.772-0.17-1.285-0.648-1.514c-0.578-0.278-1.434-0.139-2.427,0.219	c-1.362,0.491-18.774,7.884-19.78,8.312c-0.954,0.405-1.856,0.847-1.856,1.487c0,0.45,0.267,0.703,1.003,0.966	c0.766,0.273,2.695,0.858,3.834,1.172c1.097,0.303,2.346,0.04,3.046-0.395c0.742-0.461,9.305-6.191,9.92-6.693	c0.614-0.502,1.104,0.141,0.602,0.644c-0.502,0.502-6.38,6.207-7.155,6.997c-0.941,0.959-0.273,1.953,0.358,2.351	c0.721,0.454,5.906,3.932,6.687,4.49c0.781,0.558,1.573,0.811,2.298,0.811C32.191,36.439,32.573,35.484,32.934,34.375z"></path>
-                        </svg>
-                    </a>
-                </span>
-                {% endif %}
-                
-                 <!-- QQ icon -->
-                 <!-- <span class="my-span-icon">
-                    <a href="{{ site.url }}/docs/302.html?target=https://qm.qq.com/q/7Aq0tj3nvW" aria-label="{{ site.github.owner_name }}'s QQ" title="{{ site.github.owner_name }}'s QQ">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 30 30">
-                            <path d="M 15 3 C 10.74 3 7.1992187 6.2397656 7.1992188 10.259766 L 7.1992188 12.359375 C 7.3092187 12.390375 7.4275469 12.443062 7.5605469 12.539062 C 7.5605469 12.539062 11.100547 14.400391 15.060547 14.400391 C 19.020547 14.400391 22.560547 12.539062 22.560547 12.539062 C 22.645547 12.470062 22.723828 12.418859 22.798828 12.380859 C 22.796828 11.558859 22.740234 10.849766 22.740234 10.259766 C 22.740234 6.2397656 19.26 3 15 3 z M 12.900391 6 C 13.740391 6 14.400391 6.9596094 14.400391 8.0996094 C 14.400391 9.2396094 13.740391 10.199219 12.900391 10.199219 C 12.060391 10.199219 11.400391 9.2396094 11.400391 8.0996094 C 11.400391 6.9596094 12.060391 6 12.900391 6 z M 17.099609 6 C 17.939609 6 18.599609 6.9596094 18.599609 8.0996094 C 18.599609 9.2396094 17.939609 10.199219 17.099609 10.199219 C 16.259609 10.199219 15.599609 9.2396094 15.599609 8.0996094 C 15.599609 6.9596094 16.259609 6 17.099609 6 z M 13.199219 7.1992188 C 12.839219 7.1992187 12.599609 7.6196094 12.599609 8.0996094 C 12.599609 8.5796094 12.839219 9 13.199219 9 C 13.559219 9 13.800781 8.5796094 13.800781 8.0996094 C 13.800781 7.6196094 13.559219 7.1992188 13.199219 7.1992188 z M 16.800781 7.1992188 C 16.440781 7.1992188 16.199219 7.6196094 16.199219 8.0996094 C 16.199219 8.5796094 16.440781 7.8007812 16.800781 7.8007812 C 17.160781 7.8007812 17.400391 8.5796094 17.400391 8.0996094 C 17.400391 7.6196094 17.160781 7.1992187 16.800781 7.1992188 z M 15 11 C 17.2 11 19 11.35 19 11.75 C 19 12.15 17.2 13 15 13 C 12.8 13 11 12.15 11 11.75 C 11 11.35 12.8 11 15 11 z M 6.4667969 14.837891 C 5.5647969 16.247891 4.8007812 17.792531 4.8007812 19.019531 C 4.8007812 21.899531 5.640625 21.599609 5.640625 21.599609 C 6.000625 21.599609 6.600625 20.999844 7.140625 20.339844 C 7.5247566 21.41907 8.0844931 22.387256 8.7597656 23.234375 C 7.8165589 23.621355 7.1992188 24.226571 7.1992188 24.900391 C 7.1992187 26.040391 8.9396094 27 11.099609 27 C 12.229241 27 13.236188 26.733874 13.947266 26.320312 C 14.292013 26.368603 14.642286 26.400391 15 26.400391 C 15.357714 26.400391 15.707987 26.368603 16.052734 26.320312 C 16.763812 26.733874 17.770759 27 18.900391 27 C 21.060391 27 22.800781 26.040391 22.800781 24.900391 C 22.800781 24.226571 22.183441 23.621355 21.240234 23.234375 C 21.915507 22.387256 22.475243 21.41907 22.859375 20.339844 C 23.399375 20.999844 23.999375 21.599609 24.359375 21.599609 C 24.359375 21.599609 25.199219 21.899531 25.199219 19.019531 C 25.199219 17.820531 24.46875 16.278156 23.59375 14.910156 C 23.54975 14.939156 23.512937 14.969 23.460938 15 C 23.340937 15.06 19.499141 17.400391 15.119141 17.400391 C 14.039141 17.400391 13.079141 17.219062 12.119141 17.039062 C 11.939141 18.299063 11.939453 19.499063 11.939453 20.039062 C 11.939453 20.999063 11.159219 20.94 10.199219 21 C 9.2392188 21 8.5209375 21.120703 8.4609375 20.220703 C 8.4609375 20.100703 8.3997656 18.119531 8.7597656 16.019531 C 7.5597656 15.479531 6.7807031 15.06 6.7207031 15 C 6.6217031 14.944 6.5387969 14.890891 6.4667969 14.837891 z"></path>
-                        </svg>
-                    </a>
-                </span> -->
-               
-            </footer>
-        </section>
+            {% include site-footer.html %}
+        </main>
         {% if site.disqus.shortname %}
             {% include disqus_comments.html %}
         {% endif %}
+        {% include floating-promo.html %}
+        <button class="support-launcher support-float" type="button" aria-label="打开在线客服"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 9h8m-8 3h5"/></svg><span>客服</span></button>
+        <div class="support-status" role="status" hidden>客服暂未连接，<a href="/about.html">查看其他联系方式</a>。</div>
+        <button class="support-close" type="button" data-support-close hidden aria-label="关闭客服窗口">关闭客服 <span aria-hidden="true">×</span></button>
         <nav class="mobile-dock" aria-label="移动端快捷导航">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="is-active"{% endif %}><span aria-hidden="true">⌂</span>首页</a>
           <a href="{{ '/telegram.html' | relative_url }}"{% if page.url == '/telegram.html' %} class="is-active"{% endif %}><span aria-hidden="true">✈</span>电报</a>
@@ -210,7 +164,9 @@
                  }
              });
         </script>
-         <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="d2269887-8595-4140-928a-88eac2c0a381";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
+         <script type="text/javascript">window.$crisp=[];window.$crisp.push(["do","chat:hide"]);window.CRISP_WEBSITE_ID="d2269887-8595-4140-928a-88eac2c0a381";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
+         <script src="/assets/js/site-support.js" defer></script>
+         <script src="/assets/js/floating-promo.js" defer></script>
          <script async src="/assets/js/ip-check.js"></script>
     </body>
     </html>

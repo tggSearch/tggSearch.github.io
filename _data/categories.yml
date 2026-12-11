@@ -31,7 +31,7 @@ categories:
   name: 账号与工具
   short_name: 账号类
   description: 海外账号、网络工具和常用软件指南
-  icon: account-buy.webp
+  icon: /assets/img/icons/account.svg
   color: "#7C3AED"
   order: 5
 - id: line
@@ -48,3 +48,38 @@ categories:
   icon: gmail.webp
   color: "#EA4335"
   order: 7
+- id: chatgpt
+  name: ChatGPT 与 AI
+  short_name: AI 工具
+  description: ChatGPT 使用、订阅与 AI 创作
+  icon: /assets/img/icons/ai.svg
+  color: "#087f72"
+  order: 8
+- id: facebook
+  name: Facebook 教程
+  short_name: Facebook
+  description: Facebook 注册、登录与验证码问题
+  icon: /assets/img/icons/chat.svg
+  color: "#1877f2"
+  order: 9
+- id: chrome
+  name: 浏览器工具
+  short_name: 浏览器
+  description: Chrome 与浏览器实用技巧
+  icon: /assets/img/icons/browser.svg
+  color: "#96722d"
+  order: 10
+- id: netflix
+  name: Netflix 教程
+  short_name: Netflix
+  description: 流媒体账号与观看指南
+  icon: /assets/img/icons/video.svg
+  color: "#c52232"
+  order: 11
+- id: threads
+  name: Threads 教程
+  short_name: Threads
+  description: Threads 注册与社交平台使用
+  icon: /assets/img/icons/groups.svg
+  color: "#334155"
+  order: 12

@@ -1,4 +1,10 @@
+{% assign card_cover = include.post.cover %}
+{% unless card_cover %}{% assign image_parts = include.post.content | split: '/assets/img/' %}{% if image_parts.size > 1 %}{% assign card_cover = image_parts[1] | split: ')' | first | split: '"' | first | split: "'" | first | split: ' ' | first | prepend: '/assets/img/' %}{% endif %}{% endunless %}
 <article class="post-card">
+  <a class="post-card__visual" href="{{ include.post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% if card_cover %}<img src="{{ card_cover | relative_url }}" alt="" width="1200" height="675" loading="lazy" decoding="async">{% else %}<span class="post-card__placeholder"><span>探格 / 实用教程</span><strong>{{ include.post.categories | first | upcase }}</strong><span>一步一步，解决问题 ↗</span></span>{% endif %}
+  </a>
+  <div class="post-card__body">
   <div class="post-card__meta">
     {% assign category_id = include.post.categories | first | strip %}
     {% assign category_data = site.data.categories.categories | where: "id", category_id | first %}
@@ -11,4 +17,5 @@
   <h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h3>
   <p>{{ include.post.description | default: include.post.excerpt | strip_html | strip_newlines | truncate: 105 }}</p>
   <a class="post-card__more" href="{{ include.post.url | relative_url }}" aria-label="阅读《{{ include.post.title | escape }}》">阅读全文 <span aria-hidden="true">→</span></a>
+  </div>
 </article>

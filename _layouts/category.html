@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign current_category = site.data.categories.categories | where: 'id', page.category_id | first %}
+{% assign category_posts = site.categories[page.category_id] %}
+{% assign category_icon = '/assets/img/' | append: current_category.icon %}{% if current_category.icon contains '/' %}{% assign category_icon = current_category.icon %}{% endif %}
+<section class="category-hero">
+  <nav class="category-breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><span>{{ current_category.short_name }}频道</span></nav>
+  <div class="category-hero__heading"><span class="category-hero__icon"><img src="{{ category_icon }}" alt="" width="38" height="38"></span><div><h1>{{ page.title }}</h1><p>{{ current_category.description }}</p></div><span class="category-total">{{ category_posts.size }} 篇教程</span></div>
+</section>
+<nav class="category-tabs" aria-label="切换教程频道"><a href="/ai.html">AI 学习中心 ↗</a>{% for category in site.data.categories.categories %}<a href="/{{ category.id }}.html"{% if page.category_id == category.id %} class="is-current" aria-current="page"{% endif %}>{{ category.short_name }}</a>{% endfor %}</nav>
+{% assign resources = site.data.category_resources[page.category_id] %}
+{% if resources.size > 0 %}<section class="category-resources" aria-label="常用入口"><h2>常用入口</h2><div>{% for resource in resources %}<a href="{{ resource.url }}"><span>{{ resource.label }}</span><span aria-hidden="true">↗</span></a>{% endfor %}</div></section>{% endif %}
+<div class="category-layout" data-category-browser>
+  <section class="category-library" aria-labelledby="library-title">
+    <header class="category-library__header"><div><h2 id="library-title" tabindex="-1">全部教程</h2><p><span data-category-count>{{ category_posts.size }}</span> 篇内容，按最新发布排序</p></div><form class="category-search" role="search"><label class="sr-only" for="category-query">搜索当前频道</label><input type="search" id="category-query" placeholder="搜索本频道教程" autocomplete="off"><button type="submit" aria-label="搜索当前频道">搜索</button></form></header>
+    <div class="category-filters" role="group" aria-label="按问题筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="start" aria-pressed="false">注册入门</button><button type="button" data-filter="download" aria-pressed="false">下载使用</button><button type="button" data-filter="security" aria-pressed="false">账号安全</button><button type="button" data-filter="trouble" aria-pressed="false">问题排查</button></div>
+    <div class="category-articles">{% for post in category_posts %}<article class="category-row" data-category-row data-search="{{ post.title | append: ' ' | append: post.description | strip_html | escape }}">
+      {% if post.cover %}<a class="category-row__cover" href="{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.cover }}" alt="" width="160" height="90" loading="lazy"></a>{% endif %}
+      <div class="category-row__copy"><h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 130 }}</p><div class="category-row__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time><span>图文教程</span></div></div><a class="category-row__read" href="{{ post.url }}" aria-label="阅读{{ post.title | escape }}">阅读 <span aria-hidden="true">→</span></a>
+    </article>{% endfor %}</div>
+    <div class="category-empty" hidden><h3>没有找到相关教程</h3><p>可以换个关键词，或清除筛选查看全部内容。</p><button type="button" data-reset>查看全部教程</button></div>
+    {% assign static_pages = category_posts.size | plus: 11 | divided_by: 12 %}{% if static_pages > 1 %}<nav class="category-pagination" aria-label="频道文章分页">{% for number in (1..static_pages) %}<a href="/{{ page.category_id }}.html?page={{ number }}#library-title" aria-label="前往第 {{ number }} 页">{{ number }}</a>{% endfor %}</nav>{% else %}<nav class="category-pagination" aria-label="频道文章分页" hidden></nav>{% endif %}<p class="category-result-note" aria-live="polite" data-category-status></p>
+  </section>
+  <aside class="category-aside"><section><h2>从问题开始</h2><a href="/search.html?q=验证码">收不到验证码 →</a><a href="/search.html?q=注册">注册与登录 →</a><a href="/search.html?q=安全">账号安全 →</a><a href="/search.html">搜索全站教程 →</a></section><section class="category-help"><img src="/assets/img/brand/help.webp" alt="" width="56" height="56"><h2>还没找到答案？</h2><p>准备好设备型号和报错信息，我们帮你一起排查。</p><button class="support-launcher" type="button">联系在线客服 ↗</button></section></aside>
+</div>
+<script src="/assets/js/category-browser.js" defer></script>

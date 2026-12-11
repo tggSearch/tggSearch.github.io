@@ -4,6 +4,9 @@ description: 登录 Telegram 时提示“验证码已发送到其他设备”？
 canonical_url: 'https://tggsearch.github.io/docs/telegram-send-device-code-to-other.html'
 categories: [ telegram ]
 ---
+
+> **更新提示（2026-12-11）：**本文含早期经验性做法，不能作为当前所有账号的通用规则。请优先阅读 [Telegram 收不到验证码 2027 技术排查教程](/docs/telegram-no-verification-code-2027.html)，按官方最新版和实际验证方式排查；不要反复退出登录来触发邮箱验证。
+
 前几天一个朋友突然问我：“我登个 Telegram，怎么提示说验证码发到其他设备去了？手机短信根本没收到啊？”
 
 你是不是也遇到过这种情况？  

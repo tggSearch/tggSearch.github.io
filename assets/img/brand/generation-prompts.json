@@ -1,0 +1,19 @@
+{
+  "method": "built-in image_gen",
+  "logo": "Use case: logo-brand. Create a polished standalone brand symbol for a Chinese tutorial portal called 探格教程 (TGGSEARCH), but NO TEXT, NO LETTERS. A bold geometric compass pointer merged with an open book, simple memorable silhouette, rounded square cobalt blue tile, white folded-page negative space with one small mint accent. Flat vector-like professional identity, precise geometry, suitable favicon at 32px, centered large icon with narrow transparent margins, no presentation board, no mockup, no shadows, no extra objects. Transparent background outside the rounded square.",
+  "illustrations": [
+    [
+      "search",
+      "Use case: stylized-concept. A single premium editorial 3D icon for a tutorial portal: cobalt blue magnifying glass inspecting a small white document with three navy lines and one mint green checkmark. Soft matte ceramic material, subtle dimensional depth, front three-quarter view, tidy compact centered composition filling 80% square, tasteful soft contact shadow, no text, no letters, no logo, no surrounding scene. Transparent background. Designed for display at 96 pixels."
+    ],
+    [
+      "download",
+      "Use case: stylized-concept. A single premium editorial 3D icon for a tutorial portal: a cobalt blue download arrow entering a small white open tray, one mint green edge accent. Soft matte ceramic material, subtle dimensional depth, front three-quarter view, tidy compact centered composition filling 80% square, tasteful soft contact shadow, no text, no letters, no logo, no surrounding scene. Transparent background. Designed for display at 96 pixels."
+    ],
+    [
+      "help",
+      "Use case: stylized-concept. A single premium editorial 3D icon for a tutorial portal: two overlapping rounded speech bubbles, front cobalt blue bubble containing a white question mark, smaller rear mint green bubble. Soft matte ceramic material, subtle dimensional depth, front three-quarter view, tidy compact centered composition filling 80% square, tasteful soft contact shadow, no other text, no letters, no logo, no surrounding scene. Transparent background. Designed for display at 96 pixels."
+    ]
+  ],
+  "topicAtlas": "Use case: stylized-concept. Asset type: a single production UI icon sprite atlas, EXACT 4 columns by 3 rows, 12 equally sized square cells, one distinct centered icon per cell. Full square canvas, equal 25% width columns and 33.333% height rows, no gaps, transparent background throughout. Each icon occupies central 65% of its own cell, no icon crosses cell boundaries. Coordinated premium friendly matte 3D editorial style in cobalt blue, white, mint, occasional warm amber accents, soft lighting, subtle shadow. Row 1 left to right: person with small plus badge (register), verification message with three dots (code), download arrow entering tray (download), protective shield with checkmark (security). Row 2 left to right: padlock with small clock (restriction), two people busts (community), gold star with cobalt ribbon (membership), play button on small screen (video). Row 3 left to right: wifi signal (network), blue four-point sparkle (AI), white envelope with blue edge (email), two blue and gold stacked coins (finance). NO TEXT, NO LETTERS, NO LABELS, NO NUMBERS, no outer frame, no colored backgrounds. Important exact uniform grid positions, these will be displayed as cropped CSS sprites on a tutorial website."
+}

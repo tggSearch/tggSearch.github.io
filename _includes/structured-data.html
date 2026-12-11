@@ -1,0 +1,32 @@
+{% assign sd_site = '/' | absolute_url %}
+{% assign sd_logo = site.data.site.logo | absolute_url %}
+{% assign sd_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+{% assign sd_title = page.title %}{% if paginator.page > 1 %}{% capture sd_title %}教程归档 · 第 {{ paginator.page }} 页{% endcapture %}{% endif %}
+{% assign sd_category_id = page.category_id | default: page.categories.first %}
+{% assign sd_category = site.data.categories.categories | where: 'id', sd_category_id | first %}
+{% assign sd_image = page.cover | default: page.image.path | default: page.image %}
+{% capture sd_json %}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Organization","@id":{{ sd_site | append: '#organization' | jsonify }},"name":{{ site.data.site.site_name | default: site.title | jsonify }},"url":{{ sd_site | jsonify }},"logo":{"@type":"ImageObject","url":{{ sd_logo | jsonify }}}},
+    {"@type":"WebSite","@id":{{ sd_site | append: '#website' | jsonify }},"url":{{ sd_site | jsonify }},"name":{{ site.data.site.site_name | default: site.title | jsonify }},"inLanguage":"zh-CN","publisher":{"@id":{{ sd_site | append: '#organization' | jsonify }}}},
+    {"@type":{% if is_post %}"BlogPosting"{% elsif is_category or page.ai_center or page.software_market %}"CollectionPage"{% else %}"WebPage"{% endif %},"@id":{{ include.canonical | append: '#content' | jsonify }},"url":{{ include.canonical | jsonify }},"name":{{ sd_title | jsonify }},"headline":{{ sd_title | jsonify }},"description":{{ sd_description | jsonify }},"inLanguage":"zh-CN","isPartOf":{"@id":{{ sd_site | append: '#website' | jsonify }}}
+      {% if is_post %},"mainEntityOfPage":{{ include.canonical | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"dateModified":{{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},"author":{"@type":"Person","name":{{ page.author | default: site.author | jsonify }}},"publisher":{"@id":{{ sd_site | append: '#organization' | jsonify }}},"articleSection":{{ sd_category.name | default: sd_category_id | jsonify }}{% if sd_image and sd_image != '' %},"image":{{ sd_image | absolute_url | jsonify }}{% endif %}{% endif %}
+    }
+    {% if is_post or is_category or page.ai_center or page.software_market %},
+    {"@type":"BreadcrumbList","@id":{{ include.canonical | append: '#breadcrumbs' | jsonify }},"itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":{{ sd_site | jsonify }}}{% if is_post and sd_category %},{"@type":"ListItem","position":2,"name":{{ sd_category.name | jsonify }},"item":{{ '/' | append: sd_category.id | append: '.html' | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ include.canonical | jsonify }}}{% else %},{"@type":"ListItem","position":2,"name":{{ page.title | jsonify }},"item":{{ include.canonical | jsonify }}}{% endif %}]}
+    {% endif %}
+    {% if is_category %},
+    {"@type":"ItemList","@id":{{ include.canonical | append: '#tutorials' | jsonify }},"numberOfItems":{{ site.categories[page.category_id].size | default: 0 }},"itemListElement":[{% for listed in site.categories[page.category_id] %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ listed.title | jsonify }},"url":{{ listed.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+    {% elsif page.software_market %},
+    {"@type":"ItemList","@id":{{ include.canonical | append: '#software' | jsonify }},"numberOfItems":{{ site.data.downloads.apps.size }},"itemListElement":[{% for app in site.data.downloads.apps %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"SoftwareApplication","name":{{ app.name | jsonify }},"operatingSystem":{{ app.platforms | join: ', ' | jsonify }},"applicationCategory":{{ app.category | jsonify }},"description":{{ app.description | jsonify }},"url":{{ app.url | jsonify }},"downloadUrl":{{ app.url | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+    {% elsif page.ai_center %},
+    {"@type":"ItemList","@id":{{ include.canonical | append: '#resources' | jsonify }},"numberOfItems":{{ site.data.ai.resources.size }},"itemListElement":[{% for resource in site.data.ai.resources %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ resource.name | jsonify }},"url":{{ resource.url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+    {% elsif paginator %},
+    {"@type":"ItemList","@id":{{ include.canonical | append: '#tutorials' | jsonify }},"numberOfItems":{{ paginator.posts.size }},"itemListElement":[{% for listed in paginator.posts %}{"@type":"ListItem","position":{{ forloop.index }},"name":{{ listed.title | jsonify }},"url":{{ listed.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+    {% endif %}
+  ]
+}
+{% endcapture %}
+<script type="application/ld+json">{{ sd_json | strip | replace: '</', '<\/' }}</script>

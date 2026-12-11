@@ -4,6 +4,9 @@ description: 想知道Telegram怎么绑定邮箱？本教程教你通过短信�
 canonical_url: 'https://tggsearch.github.io/docs/telegram-email-login-step.html'
 categories: [ telegram ]
 ---
+
+> **更新提示（2026-12-11）：**本文含早期经验性做法，不能作为当前所有账号的通用规则。请优先阅读 [Telegram 收不到验证码 2027 技术排查教程](/docs/telegram-no-verification-code-2027.html)，按官方最新版和实际验证方式排查；不要反复退出登录来触发邮箱验证。
+
 很多人发现，Telegram 没有一个“设置邮箱”的按钮，反而是在某些时候才会弹出绑定邮箱的提示。那这个绑定邮箱到底是怎么触发的？是不是每个人都可以绑定？本文就来帮你彻底理清这个流程。
 
 如果看完还不会，可以右下角联系我们技术客服，我们技术客服可以付费协助你解决。

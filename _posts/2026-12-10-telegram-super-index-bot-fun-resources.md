@@ -3,6 +3,9 @@ title: telegram 超级 索引 机器人：除了 AI，还有哪些资源值得�
 description: 壁纸、独立游戏、开源小工具和手工图纸，围绕日常兴趣聊聊怎样在 Telegram 上找有趣的资源。
 keywords: telegram 超级 索引 机器人, Telegram资源搜索, 有趣的资源, AI资源
 canonical_url: 'https://tggsearch.github.io/docs/telegram-super-index-bot-fun-resources.html'
+cover: /assets/img/guides/telegram-super-index-bot-fun-resources.svg
+cover_alt: 发现有趣的资源主题插图
+image: /assets/img/guides/telegram-super-index-bot-fun-resources.svg
 categories: [ telegram ]
 ---
 

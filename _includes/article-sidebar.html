@@ -1,0 +1,5 @@
+<aside class="reading-sidebar" aria-label="文章阅读导航">
+  <nav class="reading-toc" aria-label="本文目录"><h2>本文目录</h2><ol data-article-toc></ol></nav>
+  <section class="reading-related"><h2>同类教程</h2>{% assign related_id = page.categories | first %}{% assign related_count = 0 %}{% for related in site.categories[related_id] %}{% if related.url != page.url and related_count < 4 %}<a href="{{ related.url }}">{{ related.title | escape }}</a>{% assign related_count = related_count | plus: 1 %}{% endif %}{% endfor %}</section>
+  <button class="support-launcher reading-help" type="button">遇到问题？联系技术客服 ↗</button>
+</aside>

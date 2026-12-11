@@ -1,0 +1,10 @@
+{%- assign canonical_item = include.item -%}
+{%- if canonical_item.name == 'index.html' and canonical_item.url != '/' and canonical_item.url contains '/docs/page' -%}
+{{- canonical_item.url | absolute_url -}}
+{%- elsif canonical_item.canonical_url and canonical_item.canonical_url != '' -%}
+{{- canonical_item.canonical_url -}}
+{%- elsif canonical_item.category_id -%}
+{{- '/' | append: canonical_item.category_id | append: '.html' | absolute_url -}}
+{%- else -%}
+{{- canonical_item.url | absolute_url -}}
+{%- endif -%}

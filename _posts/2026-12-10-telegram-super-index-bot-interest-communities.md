@@ -3,6 +3,9 @@ title: telegram 超级 索引 机器人：找到同好，比囤一堆资源更�
 description: 从摄影、桌搭到 AI 创作，分享寻找兴趣群组和频道的方法，让资源搜索接上真实的交流与动手尝试。
 keywords: telegram 超级 索引 机器人, Telegram资源搜索, 有趣的资源, AI资源
 canonical_url: 'https://tggsearch.github.io/docs/telegram-super-index-bot-interest-communities.html'
+cover: /assets/img/guides/telegram-super-index-bot-interest-communities.svg
+cover_alt: 找到你的同好主题插图
+image: /assets/img/guides/telegram-super-index-bot-interest-communities.svg
 categories: [ telegram ]
 ---
 

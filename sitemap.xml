@@ -4,14 +4,16 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for page in site.pages %}{% unless page.sitemap == false or page.url contains '/admin/' or page.url == '/sitemap.xml' %}
-  <url>
-    <loc>{{ page.url | absolute_url | xml_escape }}</loc>
-    {% if page.last_modified_at or page.date %}<lastmod>{{ page.last_modified_at | default: page.date | date_to_xmlschema }}</lastmod>{% endif %}
-  </url>{% endunless %}{% endfor %}
-  {% for post in site.posts %}{% unless post.sitemap == false %}
-  <url>
-    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
-    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
-  </url>{% endunless %}{% endfor %}
+{% assign emitted_urls = "" | split: "," %}
+{% for entry in site.pages %}{% if entry.layout %}{% unless entry.sitemap == false or entry.url contains '/admin/' or entry.url contains '/docs/docs/' or entry.url == '/sitemap.xml' or entry.name contains ' copy.' %}
+{% capture entry_canonical %}{% include canonical-url.html item=entry %}{% endcapture %}
+{% assign entry_canonical = entry_canonical | strip %}
+{% assign entry_path = entry_canonical | remove: site.url %}
+{% unless site.data.crawl.excluded_paths contains entry_path or emitted_urls contains entry_canonical %}
+{% assign emitted_urls = emitted_urls | push: entry_canonical %}
+<url><loc>{{ entry_canonical | strip | xml_escape }}</loc>{% if entry.last_modified_at or entry.date %}<lastmod>{{ entry.last_modified_at | default: entry.date | date_to_xmlschema }}</lastmod>{% endif %}</url>
+{% endunless %}{% endunless %}{% endif %}{% endfor %}
+{% for entry in site.posts %}{% unless entry.sitemap == false or site.data.crawl.excluded_paths contains entry.url %}
+<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc><lastmod>{{ entry.last_modified_at | default: entry.date | date_to_xmlschema }}</lastmod></url>
+{% endunless %}{% endfor %}
 </urlset>

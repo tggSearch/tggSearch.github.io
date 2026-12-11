@@ -1,0 +1,133 @@
+{
+  "verified": "2026-12-11",
+  "apps": [
+    {
+      "id": "telegram-apk",
+      "name": "Telegram 官网安卓版",
+      "software": "Telegram",
+      "platforms": [
+        "Android"
+      ],
+      "category": "通讯聊天",
+      "url": "https://telegram.org/android",
+      "source": "官网 APK",
+      "description": "从 Telegram 官网获取安卓安装包，更新与设备要求以官方页面为准。",
+      "icon": "/assets/img/icons/chat.svg",
+      "mark": "TG",
+      "color": "#27a7df"
+    },
+    {
+      "id": "telegram-play",
+      "name": "Telegram Google Play 版",
+      "software": "Telegram",
+      "platforms": [
+        "Android"
+      ],
+      "category": "通讯聊天",
+      "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+      "source": "Google Play",
+      "description": "通过 Google Play 安装和更新 Telegram，适合可使用该商店的设备。",
+      "icon": "/assets/img/icons/chat.svg",
+      "mark": "TG",
+      "color": "#27a7df"
+    },
+    {
+      "id": "telegram-x",
+      "name": "Telegram X 安卓版",
+      "software": "Telegram X",
+      "platforms": [
+        "Android"
+      ],
+      "category": "通讯聊天",
+      "url": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram",
+      "source": "Google Play",
+      "description": "Telegram 应用目录列出的实验性安卓客户端；与主客户端区分选择。",
+      "icon": "/assets/img/icons/chat.svg",
+      "mark": "TX",
+      "color": "#344861"
+    },
+    {
+      "id": "clash-meta",
+      "name": "Clash Meta for Android",
+      "software": "Clash Meta",
+      "platforms": [
+        "Android"
+      ],
+      "category": "网络工具",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+      "source": "项目发布页",
+      "description": "Clash 系安卓客户端。打开项目 Releases，按设备架构选择 APK。",
+      "icon": "/assets/img/icons/network.svg",
+      "mark": "CM",
+      "color": "#7160da"
+    },
+    {
+      "id": "flclash",
+      "name": "FlClash 安卓与桌面版",
+      "software": "FlClash",
+      "platforms": [
+        "Android",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "category": "网络工具",
+      "url": "https://github.com/concord-net/FlClash/releases",
+      "source": "项目发布页",
+      "description": "基于 Clash.Meta 的跨平台客户端；安卓用户选择对应 APK，桌面端选择对应系统包。",
+      "icon": "/assets/img/icons/network.svg",
+      "mark": "FL",
+      "color": "#158b88"
+    },
+    {
+      "id": "clash-verge",
+      "name": "Clash Verge Rev 桌面版",
+      "software": "Clash Verge Rev",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "category": "网络工具",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+      "source": "项目发布页",
+      "description": "面向 Windows、macOS、Linux 的 Clash 系桌面客户端，不是安卓 APK。",
+      "icon": "/assets/img/icons/network.svg",
+      "mark": "CV",
+      "color": "#6258d5"
+    },
+    {
+      "id": "v2rayng",
+      "name": "v2rayNG 安卓版",
+      "software": "v2rayNG",
+      "platforms": [
+        "Android"
+      ],
+      "category": "网络工具",
+      "url": "https://github.com/2dust/v2rayNG/releases",
+      "source": "项目发布页",
+      "description": "安卓网络代理客户端，可作为寻找安卓代理软件时的另一选择，并非 Shadowrocket 安卓版。",
+      "icon": "/assets/img/icons/network.svg",
+      "mark": "NG",
+      "color": "#43905e"
+    },
+    {
+      "id": "shadowrocket",
+      "name": "Shadowrocket 小火箭",
+      "software": "Shadowrocket",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "tvOS"
+      ],
+      "category": "网络工具",
+      "url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+      "source": "Apple App Store",
+      "description": "这里收录 Shadow Launch Technology Limited 的 Apple 商店版本。安卓设备请查看上方安卓客户端，不将同名 APK 当作此产品。",
+      "icon": "/assets/img/icons/download.svg",
+      "mark": "SR",
+      "color": "#e87848"
+    }
+  ]
+}

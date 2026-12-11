@@ -1,0 +1,26 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# 探格教程
+
+> 中文软件教程与 AI 学习资源网站。软件使用、版本相关问题和 AI 实践应结合文章的核验日期与原始官方资料阅读。
+
+## 内容入口
+- [软件下载中心]({{ "/downloads.html" | absolute_url }}): Telegram、Clash 系列与 Shadowrocket 的平台与下载渠道导航。
+- [网站首页]({{ '/' | absolute_url }}): 软件与平台教程导航。
+- [AI 学习中心]({{ '/ai.html' | absolute_url }}): 软件下载、国内安装、账号登录、会员开通、常见问题与进阶开发资源。
+- [内容编写与更新说明]({{ '/editorial.html' | absolute_url }}): 来源、版本、更新与更正说明。
+
+## 机器可读索引
+- [文章元数据 JSON]({{ '/knowledge.json' | absolute_url }}): 标题、原文地址、摘要、分类与真实发布/修改日期。
+- [AI 资源 JSON]({{ '/ai-resources.json' | absolute_url }}): 官方资源链接、分类与入口核验日期。
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }}): 公开可索引页面。
+
+## 软件教程频道
+{% for category in site.data.categories.categories %}- [{{ category.name }}]({{ '/' | append: category.id | append: '.html' | absolute_url }}): {{ category.description }}
+{% endfor %}
+## 最近发布
+{% for post in site.posts limit: 20 %}{% unless post.sitemap == false or site.data.crawl.excluded_paths contains post.url %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}
+{% endunless %}{% endfor %}

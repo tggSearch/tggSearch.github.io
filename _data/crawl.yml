@@ -1,0 +1,6 @@
+# 与现有 robots.txt 的精确禁止路径一致；不改变机器人访问权限。
+excluded_paths:
+  - /docs/302.html
+  - /docs/youtube-download.html
+  - /docs/91.html
+  - /docs/chigua.html
