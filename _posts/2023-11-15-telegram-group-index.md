@@ -5,6 +5,8 @@ description: 电报群组大全导航，为你找到最优质的telegram群，�
 canonical_url: 'https://tggsearch.github.io/docs/telegram-group-index.html'
 categories: [ telegram ]
 pin: true
+noindex: true
+sitemap: false
 ---
 电报也就是 telegram 纸飞机，其搜索功能是非常弱化的，在电报里面是搜索不到你想要的资源的，如果你想要搜索一些比较好的资源，需要用到一些比较好的电报机器搜索机器人，而这篇文章就是告诉你怎么去用这个中文导航机器人。
 

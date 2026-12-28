@@ -5,6 +5,8 @@ description: 老司机开车交友修车，开车飞机群，电报开车群，�
 canonical_url: 'https://tggsearch.github.io/docs/telegram-driver-bus.html'
 categories: [ telegram ]
 pin: true
+noindex: true
+sitemap: false
 ---
 开车就找导航机器人 @ChineseMainSearchBot 想找到电报 telegram 开车群，方法就是找到一个好的搜索机器人，下面就是 telegram 开车群的加入方法，以及搜索方法。你可以找到开车看片群，片源网址，本地喝茶品茶修车群等等，还可以找到一些免费资源。
 
