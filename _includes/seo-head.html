@@ -19,7 +19,7 @@
   {% assign seo_base = seo_base | replace: seo_old_title, seo_new_title %}
 {% endif %}
 {{ seo_base }}
-{% if paginator.page > 1 %}
+{% if page.noindex or paginator.page > 1 %}
 <meta name="robots" content="noindex, follow, max-image-preview:large">
 {% else %}
 <meta name="robots" content="max-image-preview:large">
