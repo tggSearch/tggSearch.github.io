@@ -1,10 +1,14 @@
 ---
 layout: default
-title: Twitter 福利账号，推特资源精选
-description: 推特要想找到一些好的资源，比如女优资源、个人福利账号、微密 & onlyfans & sm等圈子账号以及cosplay账号和黄推账号，需要花费点时间，但是作为男生，我们这里精选了一批男生福利账号，当然不仅仅是黄推账号了，我们还有各种其他的福利账号。
+title: Twitter/X 账号查找与安全辨别指南
+description: 本文介绍 Twitter/X 账号和公开内容的查找方法，重点说明账号真实性、外部链接、付费诱导和隐私安全风险。
 canonical_url: 'https://tggsearch.github.io/docs/twitter-welfare.html'
 categories: [ twitter ]
 ---
+Twitter/X 账号和用户名可能随时更改，公开账号列表不代表账号经过认证，也不代表外部链接安全。查看或联系陌生账号时，请避免泄露手机号、验证码和付款信息，并留意仿冒账号与钓鱼页面。
+
+如果你主要想解决 Twitter/X 的使用问题，可以先阅读 [Twitter/X 视频高清设置教程](/docs/twitter-hd.html)。
+
 里面应有尽有，当然大部分是男生福利账号，女生也是可以看的，相信有一些女生也是喜欢的。请注意下面的账号有一部分可能是素材引流账号，涉及金钱交易请慎重，这里不保证下面的账号是真人账号，这里也没有进行认证。
 ### 女优资源
 

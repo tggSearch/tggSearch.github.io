@@ -1,11 +1,15 @@
 ---
 layout: default
-title: 电报 Telegram开车群，30万电报中文福利群，为你精选
-description: 老司机开车交友修车，开车飞机群，电报开车群，电报福利群，找片源，喝茶群，本地上门服务应有尽有。电报 telegram 有个好处就是资源非常的丰富，你可以在telegram中找到非常多的开车资源。
+title: Telegram 群组搜索方法：中文群查找与安全辨别指南
+description: 本文介绍 Telegram 中文群组的搜索和筛选方法，并说明陌生群组、外部链接和付费服务中的账号安全与诈骗风险。
 canonical_url: 'https://tggsearch.github.io/docs/telegram-driver-bus.html'
 categories: [ telegram ]
 pin: true
 ---
+本文整理的是 Telegram 群组搜索和筛选方法，重点放在如何判断群组是否可信、如何保护账号和避免误点外部链接。群组名称、成员数量和内容都可能随时变化，进入前请先核对来源，不要向陌生人转账或提交验证码。
+
+如果你刚开始使用 Telegram，可以先阅读 [Telegram 群组无法加入的常见原因](/docs/telegram-group-limit.html)。
+
 开车就找导航机器人 @ChineseMainSearchBot 想找到电报 telegram 开车群，方法就是找到一个好的搜索机器人，下面就是 telegram 开车群的加入方法，以及搜索方法。你可以找到开车看片群，片源网址，本地喝茶品茶修车群等等，还可以找到一些免费资源。
 
 ### 加入中文索引群或者直接与机器人对话

@@ -1,11 +1,15 @@
 ---
 layout: default
-title: Telegram 群组大全 电报中文群组搜索 优质电报群推荐
-description: 电报群组大全导航，为你找到最优质的telegram群，群组搜索，精选优质中文群，telegram开车群，想找到电报精选优质群组哪里去找？你可以来这里，帮你找到你想要的群。收纳了各种优质导航群，通过导航群可以帮助你快速的搜索到想要的资源。
+title: Telegram 群组搜索与中文群导航：查找方法和风险提示
+description: 介绍 Telegram 中文群组的搜索、分类和筛选方法，帮助你判断群组来源、识别诈骗风险，并处理无法加入或链接失效的问题。
 canonical_url: 'https://tggsearch.github.io/docs/telegram-group-index.html'
 categories: [ telegram ]
 pin: true
 ---
+这是一份 Telegram 群组搜索方法整理。群组名称、链接和成员数量会持续变化，本文中的示例仅用于说明操作步骤。进入陌生群组前，请确认来源并保护手机号、登录验证码和付款信息。
+
+遇到群组打不开、链接失效或无法加入时，可以继续查看 [Telegram 群限制与无法加入排查](/docs/telegram-group-limit.html)。
+
 电报也就是 telegram 纸飞机，其搜索功能是非常弱化的，在电报里面是搜索不到你想要的资源的，如果你想要搜索一些比较好的资源，需要用到一些比较好的电报机器搜索机器人，而这篇文章就是告诉你怎么去用这个中文导航机器人。
 
 `为了更优质服务，近期我们将统计搜索最多的关键词，将其列出最佳的群，在下方有搜索关键词优质群`

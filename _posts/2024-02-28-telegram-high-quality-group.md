@@ -1,11 +1,15 @@
 ---
 layout: default
-title: telegram 优质电报群｜精选分类优质电报群（持续更新）
-description: tggsearch 官方出品精选优质分类，包括：吃瓜电报群、海角社区电报群、糖心vlog telegram、麻豆、反差、萝莉、探花等，telegram 群，由机器人 @ChineseMainSearchBot 提供数据支持。
+title: Telegram 群组导航与搜索方法：分类查找和安全提醒
+description: 本文整理 Telegram 群组的分类查找方法和来源核验要点，帮助你识别失效链接、诈骗群组和不安全的外部跳转。
 canonical_url: 'https://tggsearch.github.io/docs/telegram-high-quality-group.html'
 categories: [ telegram ]
 pin: false
 ---
+群组链接和名称可能随时变化，本文只提供查找思路和安全检查方法，不对第三方群组的内容、成员或交易作保证。不要在陌生群组中公开手机号、登录验证码、身份证件或付款信息。
+
+如果链接打不开或加入后被移除，请参考 [Telegram 群组无法加入的原因](/docs/telegram-group-limit.html)。
+
 telegram 目前是很多假群，要想找到比较好的优质的电报群是比较难的，为了让大家减少挑选的时间，tggsearch 官方准备了一份优质的电报群列表，来满足大家最基本的需求，如果没有在你的需求里面，可以前往电报群 @chineseSearchService 自行搜索。
 
 这里我们按照搜索最多的分类挑选。更多请前往电报群：[https://t.me/awuawua](./302.html?target=https://t.me/awuawua) 回复每一栏的关键词即可。

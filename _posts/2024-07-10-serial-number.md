@@ -1,10 +1,14 @@
 ---
 layout: default
-title: 番号是什么，番号怎么用，番号如何下载，哪里有番号大全
-description: 番号是什么，番号哪里输入，番号索引哪里有番号资源，怎么找到番号后面对应的视频资源，番号怎么下载，如何观看番号资源，相信这些都是大家所想要知道的。
+title: 番号是什么？编号含义、搜索方式与网络安全提醒
+description: 解释网络语境中“番号”的含义和常见格式，并说明搜索时的钓鱼链接、恶意下载和隐私泄露风险。
 canonical_url: 'https://tggsearch.github.io/docs/serial-number.html'
 categories: [ account ]
 ---
+本文只解释“番号”这一网络用语及其常见格式，不提供文件下载或第三方资源担保。搜索相关内容时，请避免打开来路不明的站点，不要安装未知软件，也不要提交账号、银行卡或验证码。
+
+如果你是通过 Telegram 或 Twitter/X 看到相关关键词，可以先阅读 [Telegram 群组搜索与安全提醒](/docs/telegram-group-index.html) 和 [Twitter/X 账号安全辨别指南](/docs/twitter-welfare.html)。
+
 番号，原本是指军队中的编号码，但在如今的互联网时代，番号更多指的是日本成人影片（Japanese Adult Video，简称JAV）的识别编号。每部影片都有一个唯一的编号，这个编号通常由字母和数字组成，用于区分不同的影片和方便查询。例如，ABP-123、SSNI-345 等都是常见的番号格式。
 
 ### 为什么番号很重要？
