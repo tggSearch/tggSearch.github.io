@@ -5,8 +5,6 @@ description: tggsearch 官方出品精选优质分类，包括：吃瓜电报群
 canonical_url: 'https://tggsearch.github.io/docs/telegram-high-quality-group.html'
 categories: [ telegram ]
 pin: false
-noindex: true
-sitemap: false
 ---
 telegram 目前是很多假群，要想找到比较好的优质的电报群是比较难的，为了让大家减少挑选的时间，tggsearch 官方准备了一份优质的电报群列表，来满足大家最基本的需求，如果没有在你的需求里面，可以前往电报群 @chineseSearchService 自行搜索。
 
